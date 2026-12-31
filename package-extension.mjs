@@ -41,7 +41,12 @@ for (const item of copyTargets) {
   const dst = path.join(outDir, item.to);
   if (fs.existsSync(src)) {
     fs.mkdirSync(path.dirname(dst), { recursive: true });
-    fs.cpSync(src, dst, { recursive: true });
+    if (dst.endsWith('.bat')) {
+      const text = fs.readFileSync(src, 'utf8').replace(/\r?\n/g, '\r\n');
+      fs.writeFileSync(dst, text, 'ascii');
+    } else {
+      fs.cpSync(src, dst, { recursive: true });
+    }
   }
 }
 
