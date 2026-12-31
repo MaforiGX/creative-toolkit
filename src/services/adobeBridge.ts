@@ -32,28 +32,83 @@ function escapeExtendScriptString(value: string): string {
   return value.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, '\\n').replace(/\r/g, '');
 }
 
-function evalHostScript<T = Record<string, unknown>>(script: string): Promise<T | null> {
+let cachedIframeBridge: boolean | null = null;
+let bridgeCounter = 0;
+
+function hasDirectCep(): boolean {
+  return typeof window !== 'undefined' && Boolean(window.__adobe_cep__);
+}
+
+function sendBridgeRequest(payload: { type: 'ping' | 'evalScript'; script?: string }, timeoutMs = 4000): Promise<string | null> {
   return new Promise((resolve) => {
-    if (typeof window === 'undefined' || !window.__adobe_cep__) {
+    if (typeof window === 'undefined' || window.parent === window) {
       resolve(null);
       return;
     }
-    window.__adobe_cep__.evalScript(script, (raw) => {
-      try {
-        resolve(JSON.parse(raw) as T);
-      } catch {
-        resolve(null);
-      }
+    const id = `ct-cep-${++bridgeCounter}-${Date.now()}`;
+    const timer = window.setTimeout(() => {
+      window.removeEventListener('message', onMessage);
+      resolve(null);
+    }, timeoutMs);
+
+    function onMessage(event: MessageEvent) {
+      const data = event.data;
+      if (!data || data.channel !== 'creative-toolkit-cep' || data.id !== id) return;
+      window.clearTimeout(timer);
+      window.removeEventListener('message', onMessage);
+      resolve(typeof data.result === 'string' ? data.result : null);
+    }
+
+    window.addEventListener('message', onMessage);
+    window.parent.postMessage({ channel: 'creative-toolkit-cep', id, ...payload }, '*');
+  });
+}
+
+async function detectIframeCepBridge(): Promise<boolean> {
+  if (cachedIframeBridge !== null) return cachedIframeBridge;
+  if (typeof window === 'undefined' || window.parent === window) {
+    cachedIframeBridge = false;
+    return false;
+  }
+  const raw = await sendBridgeRequest({ type: 'ping' }, 900);
+  try {
+    const parsed = raw ? (JSON.parse(raw) as { ok?: boolean; available?: boolean }) : null;
+    cachedIframeBridge = Boolean(parsed?.ok && parsed?.available);
+  } catch {
+    cachedIframeBridge = false;
+  }
+  return cachedIframeBridge;
+}
+
+function evalHostScript<T = Record<string, unknown>>(script: string): Promise<T | null> {
+  if (hasDirectCep()) {
+    return new Promise((resolve) => {
+      window.__adobe_cep__!.evalScript(script, (raw) => {
+        try {
+          resolve(JSON.parse(raw) as T);
+        } catch {
+          resolve(null);
+        }
+      });
     });
+  }
+  return sendBridgeRequest({ type: 'evalScript', script }).then((raw) => {
+    if (!raw) return null;
+    try {
+      return JSON.parse(raw) as T;
+    } catch {
+      return null;
+    }
   });
 }
 
 export function isRunningInAdobeCep(): boolean {
-  return typeof window !== 'undefined' && Boolean(window.__adobe_cep__);
+  return hasDirectCep() || cachedIframeBridge === true;
 }
 
 export async function getAdobeHostContext(): Promise<HostContextInfo> {
-  if (!isRunningInAdobeCep()) {
+  const liveCep = hasDirectCep() || (await detectIframeCepBridge());
+  if (!liveCep) {
     return {
       host: 'standalone',
       appName: 'Standalone Browser Preview',

@@ -34,7 +34,8 @@ export function LazyPreview({
   const [hovered, setHovered] = useState(false);
   const [loadError, setLoadError] = useState(false);
 
-  const safeUrl = isSafeMediaUrl(resource.previewUrl) ? resource.previewUrl : null;
+  const isFileRuntime = typeof window !== 'undefined' && window.location?.protocol === 'file:';
+  const safeUrl = isSafeMediaUrl(resource.previewUrl, isFileRuntime) ? resource.previewUrl : null;
   const isGif = resource.previewKind === 'gif';
   const exceedsGifLimit = isGif && !previewManager.isWithinGifLimit(resource.previewSizeBytes, gifMaxSizeMb);
 

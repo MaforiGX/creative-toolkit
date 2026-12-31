@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { AlertCircle, CheckCircle2, FolderPlus, Loader2, Play, Trash2 } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { getTranslations } from '../core/i18n';
+import { hasCepNodeBackend, pickLocalFolder } from '../services/localCepBackend';
 import type { FolderRole, Language, LibraryFolder, ScanProgress } from '../core/types';
 
 interface LibrarySetupWizardProps {
@@ -149,6 +150,18 @@ export function LibrarySetupWizard({
               placeholder={t.wizard.pathPlaceholder}
               className="flex-1 rounded-lg border border-[#2D2842] bg-[#0B0A10] px-3.5 py-2.5 font-mono text-xs text-white placeholder:text-zinc-500 focus:border-violet-500 focus:outline-none"
             />
+            {hasCepNodeBackend() && (
+              <button
+                type="button"
+                onClick={() => {
+                  const chosen = pickLocalFolder(roleLabels[activeRole]);
+                  if (chosen) setPathInput(chosen);
+                }}
+                className="rounded-lg border border-[#342E4E] bg-[#191626] px-3.5 py-2.5 text-sm font-medium text-zinc-100 transition-colors hover:border-violet-500/50 whitespace-nowrap shrink-0"
+              >
+                {language === 'ru' ? 'Обзор...' : 'Browse...'}
+              </button>
+            )}
             <button
               type="submit"
               disabled={busy || !pathInput.trim()}

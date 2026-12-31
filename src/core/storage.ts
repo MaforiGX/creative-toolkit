@@ -31,12 +31,13 @@ export function formatRelativeDate(iso: string | null | undefined, lang: 'ru' | 
   return date.toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'en-US');
 }
 
-export function isSafeMediaUrl(url: string | null | undefined): boolean {
+export function isSafeMediaUrl(url: string | null | undefined, allowFile = false): boolean {
   if (!url) return false;
   if (url.startsWith('/') && !url.startsWith('//')) return true;
   if (url.startsWith('blob:')) return true;
   try {
     const parsed = new URL(url);
+    if (allowFile && parsed.protocol === 'file:') return true;
     return parsed.protocol === 'http:' || parsed.protocol === 'https:';
   } catch {
     return false;

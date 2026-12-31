@@ -79,28 +79,23 @@ npm run dev
 Приложение откроется на `http://localhost:3000`.  
 При первом запуске автоматически создаётся изолированная демо-библиотека `./demo-library` (сгенерированные превью и реальные PCM `.wav` аудиофайлы для SFX и музыки), чтобы вы могли сразу проверить индексацию, поиск, избранное и плеер.
 
-### 2. Установка в Adobe After Effects / Premiere Pro (CEP 11/12)
+### 2. Автономная установка в Adobe After Effects / Premiere Pro (БЕЗ сервера и Node.js)
 
-1. Соберите frontend:
-   ```bash
-   npm run build
-   ```
-2. Скопируйте папку проекта в директорию расширений Adobe CEP:
-   - **Windows**: `C:\Users\<USER>\AppData\Roaming\Adobe\CEP\extensions\com.creativetoolkit.panel`
-   - **macOS**: `~/Library/Application Support/Adobe/CEP/extensions/com.creativetoolkit.panel`
-3. Включите режим отладки неподписанных расширений (`PlayerDebugMode = 1`):
-   - **Windows (PowerShell)**:
-     ```powershell
-     reg add "HKCU\Software\Adobe\CSXS.11" /v PlayerDebugMode /t REG_SZ /d 1 /f
-     reg add "HKCU\Software\Adobe\CSXS.12" /v PlayerDebugMode /t REG_SZ /d 1 /f
-     ```
-   - **macOS (Terminal)**:
-     ```bash
-     defaults write com.adobe.CSXS.11 PlayerDebugMode 1
-     defaults write com.adobe.CSXS.12 PlayerDebugMode 1
-     ```
-4. Перезапустите After Effects / Premiere Pro.
-5. Откройте панель: **Window → Extensions → Creative Toolkit**.
+Для конечных пользователей **не нужен** ни Node.js, ни `npm run dev`, ни открытый PowerShell. Внутри Adobe CEP используется встроенный движок Node.js (`--enable-nodejs --mixed-context`).
+
+**Как собрать лёгкий готовый пакет для раздачи (~1–3 МБ, без `node_modules`):**
+```bash
+npm install
+npm run package
+```
+Готовая папка появится здесь: `release/com.creativetoolkit.panel/` — её можно просто заархивировать в `.zip` и отправить другим пользователям.
+
+**Как установить готовый плагин (один раз):**
+- **Windows**: запустите `install-windows.bat` (от имени администратора). Он включит `PlayerDebugMode=1` для CSXS 9–12 и скопирует плагин в `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\com.creativetoolkit.panel`.
+- **macOS**: выполните `chmod +x install-macos.sh && ./install-macos.sh`.
+- Перезапустите After Effects / Premiere Pro и откройте **Window → Extensions → Creative Toolkit**.
+
+Индекс библиотеки, избранное, история и настройки сохраняются в домашней папке пользователя: `~/.creative-toolkit/library-index.json`.
 
 ---
 

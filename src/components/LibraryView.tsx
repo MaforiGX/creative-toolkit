@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { AlertCircle, FolderPlus, Loader2, Power, RefreshCw, Trash2 } from 'lucide-react';
 import { getTranslations } from '../core/i18n';
 import { formatRelativeDate } from '../core/storage';
+import { hasCepNodeBackend, pickLocalFolder } from '../services/localCepBackend';
 import type { FolderRole, Language, LibraryFolder, LibraryResource, ScanProgress } from '../core/types';
 
 interface LibraryViewProps {
@@ -122,6 +123,18 @@ export function LibraryView({
             aria-label="Folder path"
             className="flex-1 rounded-lg border border-[#2D2842] bg-[#0B0A10] px-3.5 py-2.5 font-mono text-xs text-white placeholder:text-zinc-500 focus:border-violet-500 focus:outline-none"
           />
+          {hasCepNodeBackend() && (
+            <button
+              type="button"
+              onClick={() => {
+                const chosen = pickLocalFolder(t.library.addFolder);
+                if (chosen) setPathInput(chosen);
+              }}
+              className="rounded-lg border border-[#342E4E] bg-[#191626] px-3.5 py-2.5 text-sm font-medium text-zinc-100 hover:border-violet-500/50 whitespace-nowrap shrink-0"
+            >
+              {language === 'ru' ? 'Обзор...' : 'Browse...'}
+            </button>
+          )}
           <select
             value={role}
             onChange={(e) => setRole(e.target.value as FolderRole)}
