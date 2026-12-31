@@ -1,0 +1,6 @@
+{
+  "name": "Creative Toolkit",
+  "description": "Local resource library and Adobe After Effects & Premiere Pro extension for presets, SFX, music, favorites, history, and Whisper auto subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
