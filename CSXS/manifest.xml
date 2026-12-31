@@ -25,7 +25,7 @@
     <Extension Id="com.creativetoolkit.panel.main">
       <DispatchInfo>
         <Resources>
-          <MainPath>./dist/index.html</MainPath>
+          <MainPath>./cep/app/index.html</MainPath>
           <ScriptPath>./cep/jsx/index.jsx</ScriptPath>
           <CEFCommandLine>
             <Parameter>--enable-nodejs</Parameter>

@@ -2,26 +2,33 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 /**
- * Builds a lightweight, standalone, zero-server Adobe CEP distribution folder:
+ * Copies Vite's built dist/ into cep/app/ (NOT gitignored!) and packages
+ * a standalone, zero-server Adobe CEP distribution folder:
  *   release/com.creativetoolkit.panel/
- * Contains ONLY CSXS/, dist/, cep/js/, cep/jsx/, and one-click installers.
  * NO node_modules, NO external server, NO npm install needed for end users!
  */
 const root = process.cwd();
+const distDir = path.join(root, 'dist');
+const cepAppDir = path.join(root, 'cep', 'app');
 const outDir = path.join(root, 'release', 'com.creativetoolkit.panel');
 
-const distDir = path.join(root, 'dist');
 if (!fs.existsSync(distDir)) {
   console.error('Error: dist/ does not exist. Run "npm run build" first.');
   process.exit(1);
 }
 
+// Keep cep/app/ synced with the latest production build so GitHub downloads work out-of-the-box
+fs.rmSync(cepAppDir, { recursive: true, force: true });
+fs.mkdirSync(cepAppDir, { recursive: true });
+fs.cpSync(distDir, cepAppDir, { recursive: true });
+
+// Package standalone release folder using cep/app (never named dist so gitignore won't strip it)
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 const copyTargets = [
   { from: 'CSXS', to: 'CSXS' },
-  { from: 'dist', to: 'dist' },
+  { from: path.join('cep', 'app'), to: path.join('cep', 'app') },
   { from: path.join('cep', 'js'), to: path.join('cep', 'js') },
   { from: path.join('cep', 'jsx'), to: path.join('cep', 'jsx') },
   { from: 'install-adobe-windows.bat', to: 'install-windows.bat' },
@@ -49,5 +56,6 @@ function folderSize(dir) {
 }
 
 const sizeMb = (folderSize(outDir) / (1024 * 1024)).toFixed(2);
+console.log(`Synced compiled panel to: ${cepAppDir}`);
 console.log(`Packaged standalone CEP extension at: ${outDir}`);
-console.log(`Total size: ${sizeMb} MB (no node_modules, no server required)`);
+console.log(`Total size: ${sizeMb} MB (zero dist/ gitignore issues, no node_modules, no server)`);

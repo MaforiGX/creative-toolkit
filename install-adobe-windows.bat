@@ -22,9 +22,7 @@ if exist "%TARGET%" (
 )
 
 xcopy "%SOURCE%\CSXS" "%TARGET%\CSXS\" /E /I /Y >nul
-xcopy "%SOURCE%\dist" "%TARGET%\dist\" /E /I /Y >nul
-xcopy "%SOURCE%\cep\js" "%TARGET%\cep\js\" /E /I /Y >nul
-xcopy "%SOURCE%\cep\jsx" "%TARGET%\cep\jsx\" /E /I /Y >nul
+xcopy "%SOURCE%\cep" "%TARGET%\cep\" /E /I /Y >nul
 
 if errorlevel 1 (
   echo [ERROR] Запустите скрипт от имени администратора!
