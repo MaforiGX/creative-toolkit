@@ -1,17 +1,20 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Check, Edit3, Heart, Play, Save, X } from 'lucide-react';
 import { LazyPreview } from './LazyPreview';
 import { getTranslations } from '../core/i18n';
 import { formatBytes } from '../core/storage';
+import { getPrimaryPresetActionLabel } from '../services/adobeBridge';
 import { PRESET_CATEGORIES, type AdobeApp, type Language, type LibraryResource, type ResourceMetadata } from '../core/types';
 
 interface PresetDetailDrawerProps {
   resource: LibraryResource | null;
+  allResources: LibraryResource[];
   isFavorite: boolean;
   language: Language;
   gifAutoplay: boolean;
   gifMaxSizeMb: number;
   onClose: () => void;
+  onSelectPreset: (resource: LibraryResource) => void;
   onApply: (resource: LibraryResource) => Promise<void>;
   onToggleFavorite: (resourceId: string) => void;
   onSaveMetadata: (resourceId: string, metadata: ResourceMetadata) => Promise<void>;
@@ -19,11 +22,13 @@ interface PresetDetailDrawerProps {
 
 export function PresetDetailDrawer({
   resource,
+  allResources,
   isFavorite,
   language,
   gifAutoplay,
   gifMaxSizeMb,
   onClose,
+  onSelectPreset,
   onApply,
   onToggleFavorite,
   onSaveMetadata,
@@ -49,7 +54,30 @@ export function PresetDetailDrawer({
     setTagsText(resource.tags.join(', '));
   }, [resource]);
 
+  useEffect(() => {
+    if (!resource) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [resource, onClose]);
+
+  const related = useMemo(() => {
+    if (!resource) return [];
+    return allResources
+      .filter((r) => r.type === 'preset' && r.status !== 'missing' && r.id !== resource.id)
+      .sort((a, b) => {
+        const aSame = a.category === resource.category ? 1 : 0;
+        const bSame = b.category === resource.category ? 1 : 0;
+        return bSame - aSame;
+      })
+      .slice(0, 4);
+  }, [allResources, resource]);
+
   if (!resource) return null;
+
+  const primaryAction = getPrimaryPresetActionLabel(resource.format, language);
 
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -115,8 +143,8 @@ export function PresetDetailDrawer({
               onClick={() => onApply(resource)}
               className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-violet-500 whitespace-nowrap"
             >
-              <Play className="h-4 w-4" aria-hidden="true" />
-              <span>{t.presets.applyPreset}</span>
+              <Play className="h-4 w-4 fill-white" aria-hidden="true" />
+              <span>{primaryAction}</span>
             </button>
             <button
               type="button"
@@ -129,12 +157,12 @@ export function PresetDetailDrawer({
               }`}
             >
               <Heart className={`h-4 w-4 ${isFavorite ? 'fill-violet-400 text-violet-400' : ''}`} aria-hidden="true" />
-              <span>{isFavorite ? t.presets.removeFavorite : t.presets.addFavorite}</span>
+              <span>{isFavorite ? (language === 'ru' ? 'В избранном' : 'Saved') : (language === 'ru' ? 'В избранное' : 'Save')}</span>
             </button>
           </div>
 
           {!resource.hasMetadataFile && !editing && (
-            <p className="text-xs text-zinc-400 border-b border-[#221E33] pb-3">
+            <p className="border-b border-[#221E33] pb-3 text-xs text-zinc-400">
               {t.presets.noMetadata}
             </p>
           )}
@@ -145,38 +173,43 @@ export function PresetDetailDrawer({
                 <p className="text-sm leading-relaxed text-zinc-200">{resource.description}</p>
               )}
 
-              <dl className="divide-y divide-[#201C30] text-sm">
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.authorLabel}</dt>
-                  <dd className="text-zinc-100">{resource.author ?? '—'}</dd>
-                </div>
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.categoryLabel}</dt>
-                  <dd className="text-zinc-100">{resource.category}</dd>
-                </div>
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.appLabel}</dt>
-                  <dd className="text-zinc-100">{resource.application}</dd>
-                </div>
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.formatLabel}</dt>
-                  <dd className="font-mono text-zinc-100">.{resource.format}</dd>
-                </div>
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.fileLabel}</dt>
-                  <dd className="max-w-[60%] truncate font-mono text-xs text-zinc-200" title={resource.fileName}>
-                    {resource.fileName}
-                  </dd>
-                </div>
-                <div className="flex items-center justify-between py-2.5">
-                  <dt className="text-zinc-400">{t.presets.sizeLabel}</dt>
-                  <dd className="font-mono tabular-nums text-zinc-200">{formatBytes(resource.sizeBytes)}</dd>
-                </div>
-                <div className="py-2.5">
-                  <dt className="text-zinc-400">{t.presets.pathLabel}</dt>
-                  <dd className="mt-1 break-all font-mono text-[11px] text-zinc-400">{resource.filePath}</dd>
-                </div>
-              </dl>
+              <div>
+                <h3 className="mb-2 text-xs font-medium uppercase tracking-wider text-zinc-500">
+                  {language === 'ru' ? 'Что внутри' : "What's inside"}
+                </h3>
+                <dl className="divide-y divide-[#201C30] rounded-xl border border-[#221E33] bg-[#0D0B14] px-3.5 text-sm">
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.authorLabel}</dt>
+                    <dd className="text-zinc-100">{resource.author ?? '—'}</dd>
+                  </div>
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.categoryLabel}</dt>
+                    <dd className="text-zinc-100">{resource.category}</dd>
+                  </div>
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.appLabel}</dt>
+                    <dd className="text-zinc-100">{resource.application}</dd>
+                  </div>
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.formatLabel}</dt>
+                    <dd className="font-mono text-zinc-100">.{resource.format}</dd>
+                  </div>
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.fileLabel}</dt>
+                    <dd className="max-w-[60%] truncate font-mono text-xs text-zinc-200" title={resource.fileName}>
+                      {resource.fileName}
+                    </dd>
+                  </div>
+                  <div className="flex items-center justify-between py-2.5">
+                    <dt className="text-zinc-400">{t.presets.sizeLabel}</dt>
+                    <dd className="font-mono tabular-nums text-zinc-200">{formatBytes(resource.sizeBytes)}</dd>
+                  </div>
+                  <div className="py-2.5">
+                    <dt className="text-zinc-400">{t.presets.pathLabel}</dt>
+                    <dd className="mt-1 break-all font-mono text-[11px] text-zinc-400">{resource.filePath}</dd>
+                  </div>
+                </dl>
+              </div>
 
               {resource.tags.length > 0 && (
                 <p className="text-xs text-zinc-400">
@@ -192,11 +225,39 @@ export function PresetDetailDrawer({
                 <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{language === 'ru' ? 'Редактировать JSON метаданные' : 'Edit sidecar JSON metadata'}</span>
               </button>
+
+              {related.length > 0 && (
+                <div className="border-t border-[#221E33] pt-4">
+                  <h3 className="mb-2.5 text-xs font-medium uppercase tracking-wider text-zinc-500">
+                    {language === 'ru' ? 'Похожие из библиотеки' : 'More from your library'}
+                  </h3>
+                  <div className="grid grid-cols-2 gap-2.5">
+                    {related.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => onSelectPreset(item)}
+                        className="group overflow-hidden rounded-lg border border-[#242035] bg-[#14111D] text-left transition-colors hover:border-violet-500/45"
+                      >
+                        <LazyPreview
+                          resource={item}
+                          gifAutoplay={false}
+                          gifMaxSizeMb={gifMaxSizeMb}
+                          className="aspect-[16/10] w-full"
+                        />
+                        <span className="block truncate px-2 py-1.5 text-[11px] font-medium text-zinc-200 group-hover:text-violet-200">
+                          {item.name}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
             </>
           ) : (
             <form onSubmit={handleSave} className="space-y-3.5">
               <div>
-                <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-name">{language === 'ru' ? 'Название' : 'Name'}</label>
+                <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-name">{language === 'ru' ? 'Название' : 'Name'}</label>
                 <input
                   id="meta-name"
                   value={name}
@@ -206,7 +267,7 @@ export function PresetDetailDrawer({
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-author">{t.presets.authorLabel}</label>
+                  <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-author">{t.presets.authorLabel}</label>
                   <input
                     id="meta-author"
                     value={author}
@@ -215,7 +276,7 @@ export function PresetDetailDrawer({
                   />
                 </div>
                 <div>
-                  <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-category">{t.presets.categoryLabel}</label>
+                  <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-category">{t.presets.categoryLabel}</label>
                   <select
                     id="meta-category"
                     value={category}
@@ -229,7 +290,7 @@ export function PresetDetailDrawer({
                 </div>
               </div>
               <div>
-                <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-app">{t.presets.appLabel}</label>
+                <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-app">{t.presets.appLabel}</label>
                 <select
                   id="meta-app"
                   value={application}
@@ -242,7 +303,7 @@ export function PresetDetailDrawer({
                 </select>
               </div>
               <div>
-                <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-desc">{language === 'ru' ? 'Описание' : 'Description'}</label>
+                <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-desc">{language === 'ru' ? 'Описание' : 'Description'}</label>
                 <textarea
                   id="meta-desc"
                   rows={3}
@@ -252,7 +313,7 @@ export function PresetDetailDrawer({
                 />
               </div>
               <div>
-                <label className="block text-xs text-zinc-400 mb-1" htmlFor="meta-tags">{language === 'ru' ? 'Теги (через запятую)' : 'Tags (comma separated)'}</label>
+                <label className="mb-1 block text-xs text-zinc-400" htmlFor="meta-tags">{language === 'ru' ? 'Теги (через запятую)' : 'Tags (comma separated)'}</label>
                 <input
                   id="meta-tags"
                   value={tagsText}

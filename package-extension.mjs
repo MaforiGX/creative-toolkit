@@ -18,9 +18,16 @@ if (!fs.existsSync(distDir)) {
 }
 
 // Keep cep/app/ synced with the latest production build so GitHub downloads work out-of-the-box
+// Exclude chat reference uploads under assets/aistudio/ so the packaged extension stays compact
 fs.rmSync(cepAppDir, { recursive: true, force: true });
 fs.mkdirSync(cepAppDir, { recursive: true });
-fs.cpSync(distDir, cepAppDir, { recursive: true });
+fs.cpSync(distDir, cepAppDir, {
+  recursive: true,
+  filter: (src) => {
+    const normalized = src.replace(/\\/g, '/');
+    return !normalized.includes('/assets/aistudio');
+  },
+});
 
 // Package standalone release folder using cep/app (never named dist so gitignore won't strip it)
 fs.rmSync(outDir, { recursive: true, force: true });

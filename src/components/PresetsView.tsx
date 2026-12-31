@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
-import { Heart, History, Search } from 'lucide-react';
-import { LazyPreview } from './LazyPreview';
+import { Grid2X2, Grid3X3, Heart, History, LayoutGrid, Search } from 'lucide-react';
+import { PresetCard } from './PresetCard';
 import { getTranslations } from '../core/i18n';
 import { searchResources } from '../core/search';
 import { PRESET_CATEGORIES, type AdobeApp, type Language, type LibraryResource, type RecentEntry } from '../core/types';
@@ -13,8 +13,17 @@ interface PresetsViewProps {
   gifAutoplay: boolean;
   gifMaxSizeMb: number;
   onSelectPreset: (resource: LibraryResource) => void;
+  onApplyPreset: (resource: LibraryResource) => void;
   onToggleFavorite: (resourceId: string) => void;
 }
+
+type CardDensity = 'compact' | 'standard' | 'large';
+
+const GRID_CLASS: Record<CardDensity, string> = {
+  compact: 'grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-5 2xl:grid-cols-6',
+  standard: 'grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5',
+  large: 'grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3',
+};
 
 export function PresetsView({
   language,
@@ -24,6 +33,7 @@ export function PresetsView({
   gifAutoplay,
   gifMaxSizeMb,
   onSelectPreset,
+  onApplyPreset,
   onToggleFavorite,
 }: PresetsViewProps) {
   const t = getTranslations(language);
@@ -31,6 +41,7 @@ export function PresetsView({
   const [category, setCategory] = useState<string>('All');
   const [appFilter, setAppFilter] = useState<AdobeApp | 'All'>('All');
   const [scope, setScope] = useState<'all' | 'favorites' | 'recent'>('all');
+  const [density, setDensity] = useState<CardDensity>('standard');
 
   const favSet = useMemo(() => new Set(favorites), [favorites]);
   const recentSet = useMemo(() => new Set(recent.map((r) => r.resourceId)), [recent]);
@@ -42,43 +53,84 @@ export function PresetsView({
       app: appFilter,
       category,
     });
-    if (scope === 'favorites') return base.filter((r) => favSet.has(r.id));
-    if (scope === 'recent') return base.filter((r) => recentSet.has(r.id));
-    return base;
+    const scoped =
+      scope === 'favorites'
+        ? base.filter((r) => favSet.has(r.id))
+        : scope === 'recent'
+          ? base.filter((r) => recentSet.has(r.id))
+          : base;
+    return [...scoped].sort((a, b) => Number(Boolean(b.previewUrl)) - Number(Boolean(a.previewUrl)));
   }, [resources, query, appFilter, category, scope, favSet, recentSet]);
 
   return (
-    <div className="space-y-6 ct-animate-fade-up">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h1 className="font-display text-2xl font-semibold text-white">{t.presets.title}</h1>
-          <p className="mt-1 text-sm text-zinc-400">{t.presets.subtitle}</p>
+    <div className="space-y-5 ct-animate-fade-up">
+      <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="min-w-0">
+          <h1 className="font-display text-xl font-semibold text-white sm:text-2xl">
+            {t.presets.title}{' '}
+            <span className="font-mono text-xs font-normal text-zinc-500">({filtered.length})</span>
+          </h1>
+          <p className="mt-0.5 truncate text-xs text-zinc-400 sm:text-sm">{t.presets.subtitle}</p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center gap-1 rounded-lg border border-[#262238] bg-[#13111C] p-1">
+        <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex items-center gap-0.5 rounded-lg border border-[#262238] bg-[#13111C] p-0.5">
             {(['all', 'favorites', 'recent'] as const).map((item) => (
               <button
                 key={item}
                 type="button"
                 onClick={() => setScope(item)}
-                className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap ${
+                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-medium transition-colors whitespace-nowrap ${
                   scope === item ? 'bg-violet-600 text-white' : 'text-zinc-400 hover:text-white'
                 }`}
               >
-                {item === 'favorites' && <Heart className="h-3.5 w-3.5" aria-hidden="true" />}
-                {item === 'recent' && <History className="h-3.5 w-3.5" aria-hidden="true" />}
+                {item === 'favorites' && <Heart className="h-3 w-3" aria-hidden="true" />}
+                {item === 'recent' && <History className="h-3 w-3" aria-hidden="true" />}
                 <span>
-                  {item === 'all' ? (language === 'ru' ? 'Все' : 'All') : item === 'favorites' ? 'Favorites' : 'Recent'}
+                  {item === 'all' ? (language === 'ru' ? 'Все' : 'All') : item === 'favorites' ? 'Fav' : 'Recent'}
                 </span>
               </button>
             ))}
+          </div>
+
+          <div
+            className="flex items-center gap-0.5 rounded-lg border border-[#262238] bg-[#13111C] p-1"
+            role="group"
+            aria-label={language === 'ru' ? 'Размер карточек' : 'Card size'}
+          >
+            <button
+              type="button"
+              onClick={() => setDensity('compact')}
+              title={language === 'ru' ? 'Компактно' : 'Compact'}
+              aria-pressed={density === 'compact'}
+              className={`rounded-md p-1.5 transition-colors ${density === 'compact' ? 'bg-violet-600 text-white' : 'text-zinc-400 hover:text-white'}`}
+            >
+              <Grid3X3 className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setDensity('standard')}
+              title={language === 'ru' ? 'Обычно' : 'Standard'}
+              aria-pressed={density === 'standard'}
+              className={`rounded-md p-1.5 transition-colors ${density === 'standard' ? 'bg-violet-600 text-white' : 'text-zinc-400 hover:text-white'}`}
+            >
+              <LayoutGrid className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setDensity('large')}
+              title={language === 'ru' ? 'Крупно' : 'Large'}
+              aria-pressed={density === 'large'}
+              className={`rounded-md p-1.5 transition-colors ${density === 'large' ? 'bg-violet-600 text-white' : 'text-zinc-400 hover:text-white'}`}
+            >
+              <Grid2X2 className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
           </div>
         </div>
       </div>
 
       {/* Filters toolbar */}
-      <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <div className="relative flex-1">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500" aria-hidden="true" />
           <input
@@ -139,53 +191,21 @@ export function PresetsView({
           {t.presets.empty}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-          {filtered.map((item) => {
-            const isFav = favSet.has(item.id);
-            return (
-              <article
-                key={item.id}
-                className="group flex flex-col overflow-hidden rounded-xl border border-[#242035] bg-[#13111C] transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/45"
-              >
-                <button
-                  type="button"
-                  onClick={() => onSelectPreset(item)}
-                  className="block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-violet-500"
-                >
-                  <LazyPreview
-                    resource={item}
-                    gifAutoplay={gifAutoplay}
-                    gifMaxSizeMb={gifMaxSizeMb}
-                    className="aspect-[4/3] w-full"
-                  />
-                </button>
-                <div className="flex flex-1 flex-col justify-between p-4">
-                  <div className="flex items-start justify-between gap-2">
-                    <button
-                      type="button"
-                      onClick={() => onSelectPreset(item)}
-                      className="min-w-0 flex-1 text-left"
-                    >
-                      <h3 className="truncate font-display text-sm font-semibold text-white group-hover:text-violet-200 transition-colors">
-                        {item.name}
-                      </h3>
-                      <p className="mt-1 truncate text-xs text-zinc-400">
-                        {item.category} · {item.application} · <span className="font-mono">.{item.format}</span>
-                      </p>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => onToggleFavorite(item.id)}
-                      aria-label={isFav ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`}
-                      className="shrink-0 rounded-lg p-1.5 text-zinc-500 transition-colors hover:bg-[#1E1A2E] hover:text-violet-300"
-                    >
-                      <Heart className={`h-4 w-4 ${isFav ? 'fill-violet-400 text-violet-400' : ''}`} aria-hidden="true" />
-                    </button>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
+        <div className={`grid ${GRID_CLASS[density]}`}>
+          {filtered.map((item) => (
+            <PresetCard
+              key={item.id}
+              resource={item}
+              isFavorite={favSet.has(item.id)}
+              language={language}
+              gifAutoplay={gifAutoplay}
+              gifMaxSizeMb={gifMaxSizeMb}
+              compact={density === 'compact'}
+              onSelect={onSelectPreset}
+              onApply={onApplyPreset}
+              onToggleFavorite={onToggleFavorite}
+            />
+          ))}
         </div>
       )}
     </div>

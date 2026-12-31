@@ -11268,6 +11268,26 @@ var AudioWaveform = createLucideIcon("audio-waveform", [["path", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Box = createLucideIcon("box", [
+	["path", {
+		d: "M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z",
+		key: "hh9hay"
+	}],
+	["path", {
+		d: "m3.3 7 8.7 5 8.7-5",
+		key: "g66t2b"
+	}],
+	["path", {
+		d: "M12 22V12",
+		key: "d0xqtd"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Captions = createLucideIcon("captions", [["rect", {
 	width: "18",
 	height: "14",
@@ -11352,6 +11372,48 @@ var CircleStop = createLucideIcon("circle-stop", [["circle", {
 	rx: "1",
 	key: "1ssd4o"
 }]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Crosshair = createLucideIcon("crosshair", [
+	["circle", {
+		cx: "12",
+		cy: "12",
+		r: "10",
+		key: "1mglay"
+	}],
+	["line", {
+		x1: "22",
+		x2: "18",
+		y1: "12",
+		y2: "12",
+		key: "l9bcsi"
+	}],
+	["line", {
+		x1: "6",
+		x2: "2",
+		y1: "12",
+		y2: "12",
+		key: "13hhkx"
+	}],
+	["line", {
+		x1: "12",
+		x2: "12",
+		y1: "6",
+		y2: "2",
+		key: "10w3f3"
+	}],
+	["line", {
+		x1: "12",
+		x2: "12",
+		y1: "22",
+		y2: "18",
+		key: "15g9kq"
+	}]
+]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -11496,6 +11558,62 @@ var FolderPlus = createLucideIcon("folder-plus", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Grid2x2 = createLucideIcon("grid-2x2", [
+	["path", {
+		d: "M12 3v18",
+		key: "108xh3"
+	}],
+	["path", {
+		d: "M3 12h18",
+		key: "1i2n21"
+	}],
+	["rect", {
+		x: "3",
+		y: "3",
+		width: "18",
+		height: "18",
+		rx: "2",
+		key: "h1oib"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Grid3x3 = createLucideIcon("grid-3x3", [
+	["rect", {
+		width: "18",
+		height: "18",
+		x: "3",
+		y: "3",
+		rx: "2",
+		key: "afitv7"
+	}],
+	["path", {
+		d: "M3 9h18",
+		key: "1pudct"
+	}],
+	["path", {
+		d: "M3 15h18",
+		key: "5xshup"
+	}],
+	["path", {
+		d: "M9 3v18",
+		key: "fh3hqa"
+	}],
+	["path", {
+		d: "M15 3v18",
+		key: "14nvp0"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Heart = createLucideIcon("heart", [["path", {
 	d: "M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5",
 	key: "mvr1a0"
@@ -11600,30 +11718,50 @@ var Layers = createLucideIcon("layers", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var LoaderCircle = createLucideIcon("loader-circle", [["path", {
-	d: "M21 12a9 9 0 1 1-6.219-8.56",
-	key: "13zald"
-}]]);
+var LayoutGrid = createLucideIcon("layout-grid", [
+	["rect", {
+		width: "7",
+		height: "7",
+		x: "3",
+		y: "3",
+		rx: "1",
+		key: "1g98yp"
+	}],
+	["rect", {
+		width: "7",
+		height: "7",
+		x: "14",
+		y: "3",
+		rx: "1",
+		key: "6d4xhi"
+	}],
+	["rect", {
+		width: "7",
+		height: "7",
+		x: "14",
+		y: "14",
+		rx: "1",
+		key: "nxv5o0"
+	}],
+	["rect", {
+		width: "7",
+		height: "7",
+		x: "3",
+		y: "14",
+		rx: "1",
+		key: "1bb6yr"
+	}]
+]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var Menu = createLucideIcon("menu", [
-	["path", {
-		d: "M4 5h16",
-		key: "1tepv9"
-	}],
-	["path", {
-		d: "M4 12h16",
-		key: "1lakjw"
-	}],
-	["path", {
-		d: "M4 19h16",
-		key: "1djgab"
-	}]
-]);
+var LoaderCircle = createLucideIcon("loader-circle", [["path", {
+	d: "M21 12a9 9 0 1 1-6.219-8.56",
+	key: "13zald"
+}]]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -11872,6 +12010,20 @@ var Sparkles = createLucideIcon("sparkles", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Square = createLucideIcon("square", [["rect", {
+	width: "18",
+	height: "18",
+	x: "3",
+	y: "3",
+	rx: "2",
+	key: "afitv7"
+}]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Trash2 = createLucideIcon("trash-2", [
 	["path", {
 		d: "M10 11v6",
@@ -11974,6 +12126,16 @@ var Volume2 = createLucideIcon("volume-2", [
 		key: "ijwkga"
 	}]
 ]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Wrench = createLucideIcon("wrench", [["path", {
+	d: "M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z",
+	key: "1ngwbx"
+}]]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -14133,129 +14295,658 @@ function LazyPreview({ resource, gifAutoplay, gifMaxSizeMb, className = "", forc
 		}), shouldRenderImage && /* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#0B0A10]/70 to-transparent" })]
 	});
 }
+// src/services/adobeBridge.ts
+function escapeExtendScriptString(value) {
+	return value.replace(/\\/g, "\\\\").replace(/"/g, "\\\"").replace(/\n/g, "\\n").replace(/\r/g, "");
+}
+var cachedIframeBridge = null;
+var bridgeCounter = 0;
+function hasDirectCep() {
+	return typeof window !== "undefined" && Boolean(window.__adobe_cep__);
+}
+function sendBridgeRequest(payload, timeoutMs = 4e3) {
+	return new Promise((resolve) => {
+		if (typeof window === "undefined" || window.parent === window) {
+			resolve(null);
+			return;
+		}
+		const id = `ct-cep-${++bridgeCounter}-${Date.now()}`;
+		const timer = window.setTimeout(() => {
+			window.removeEventListener("message", onMessage);
+			resolve(null);
+		}, timeoutMs);
+		function onMessage(event) {
+			const data = event.data;
+			if (!data || data.channel !== "creative-toolkit-cep" || data.id !== id) return;
+			window.clearTimeout(timer);
+			window.removeEventListener("message", onMessage);
+			resolve(typeof data.result === "string" ? data.result : null);
+		}
+		window.addEventListener("message", onMessage);
+		window.parent.postMessage({
+			channel: "creative-toolkit-cep",
+			id,
+			...payload
+		}, "*");
+	});
+}
+async function detectIframeCepBridge() {
+	if (cachedIframeBridge !== null) return cachedIframeBridge;
+	if (typeof window === "undefined" || window.parent === window) {
+		cachedIframeBridge = false;
+		return false;
+	}
+	const raw = await sendBridgeRequest({ type: "ping" }, 900);
+	try {
+		const parsed = raw ? JSON.parse(raw) : null;
+		cachedIframeBridge = Boolean(parsed?.ok && parsed?.available);
+	} catch {
+		cachedIframeBridge = false;
+	}
+	return cachedIframeBridge;
+}
+function evalHostScript(script) {
+	if (hasDirectCep()) return new Promise((resolve) => {
+		window.__adobe_cep__.evalScript(script, (raw) => {
+			try {
+				resolve(JSON.parse(raw));
+			} catch {
+				resolve(null);
+			}
+		});
+	});
+	return sendBridgeRequest({
+		type: "evalScript",
+		script
+	}).then((raw) => {
+		if (!raw) return null;
+		try {
+			return JSON.parse(raw);
+		} catch {
+			return null;
+		}
+	});
+}
+function isRunningInAdobeCep() {
+	return hasDirectCep() || cachedIframeBridge === true;
+}
+async function getAdobeHostContext() {
+	if (!(hasDirectCep() || await detectIframeCepBridge())) return {
+		host: "standalone",
+		appName: "Standalone Browser Preview",
+		appVersion: "CEP Ready",
+		isLiveCep: false,
+		activeTargetName: null,
+		selectionCount: 0
+	};
+	const info = await evalHostScript("ctGetHostInfo()");
+	if (!info || !info.ok) return {
+		host: "standalone",
+		appName: "CEP Host (unavailable)",
+		appVersion: "unknown",
+		isLiveCep: true,
+		activeTargetName: null,
+		selectionCount: 0
+	};
+	if (info.host === "after-effects") {
+		const ctx = await evalHostScript("ctAEGetContext()");
+		return {
+			host: "after-effects",
+			appName: info.appName,
+			appVersion: info.appVersion,
+			isLiveCep: true,
+			activeTargetName: ctx?.compName ?? null,
+			selectionCount: ctx?.selectedLayerCount ?? 0
+		};
+	}
+	if (info.host === "premiere-pro") {
+		const ctx = await evalHostScript("ctPProGetContext()");
+		return {
+			host: "premiere-pro",
+			appName: info.appName,
+			appVersion: info.appVersion,
+			isLiveCep: true,
+			activeTargetName: ctx?.sequenceName ?? null,
+			selectionCount: ctx?.selectedClipCount ?? 0
+		};
+	}
+	return {
+		host: "standalone",
+		appName: info.appName,
+		appVersion: info.appVersion,
+		isLiveCep: true,
+		activeTargetName: null,
+		selectionCount: 0
+	};
+}
+async function applyPresetToHost(resource, lang) {
+	const safePath = escapeExtendScriptString(resource.filePath);
+	if (isRunningInAdobeCep()) {
+		const ctx = await getAdobeHostContext();
+		if (ctx.host === "after-effects") {
+			if (resource.format === "aep" || resource.format === "aet") {
+				const res = await evalHostScript(`ctAEImportProject("${safePath}")`);
+				if (res?.ok) return {
+					ok: true,
+					mode: "live-cep",
+					code: "AE_IMPORTED",
+					message: lang === "ru" ? `Шаблон «${res.itemName ?? resource.name}» импортирован в проект After Effects.` : `Template "${res.itemName ?? resource.name}" imported into After Effects project.`
+				};
+				return {
+					ok: false,
+					mode: "live-cep",
+					code: res?.code ?? "AE_IMPORT_ERROR",
+					message: res?.message ?? (lang === "ru" ? "Не удалось импортировать проект в After Effects." : "Failed to import template in After Effects.")
+				};
+			}
+			const res = await evalHostScript(`ctAEApplyPreset("${safePath}")`);
+			if (res?.ok) return {
+				ok: true,
+				mode: "live-cep",
+				code: "AE_APPLIED",
+				message: lang === "ru" ? `Пресет применён к ${res.appliedCount ?? 1} слою(ям) в композиции «${res.compName}».` : `Preset applied to ${res.appliedCount ?? 1} layer(s) in "${res.compName}".`
+			};
+			return {
+				ok: false,
+				mode: "live-cep",
+				code: res?.code ?? "AE_ERROR",
+				message: res?.message ?? (lang === "ru" ? "Не удалось применить пресет в After Effects." : "Failed to apply preset in After Effects.")
+			};
+		}
+		if (ctx.host === "premiere-pro") {
+			const res = await evalHostScript(`ctPProApplyResource("${safePath}")`);
+			if (res?.ok) return {
+				ok: true,
+				mode: "live-cep",
+				code: "PPRO_APPLIED",
+				message: lang === "ru" ? `MOGRT добавлен на таймлайн в «${res.sequenceName}».` : `MOGRT inserted into sequence "${res.sequenceName}".`
+			};
+			return {
+				ok: false,
+				mode: "live-cep",
+				code: res?.code ?? "PPRO_LIMIT",
+				message: res?.message ?? (lang === "ru" ? "Premiere Pro ExtendScript не поддерживает прямое применение .prfpset. Используйте ручной импорт в панель Effects." : "Premiere Pro ExtendScript does not expose direct .prfpset clip application.")
+			};
+		}
+	}
+	if (resource.format === "prfpset") return {
+		ok: false,
+		mode: "standalone",
+		code: "PRF_DOM_LIMITATION",
+		message: lang === "ru" ? "В браузерном режиме нет живого подключения к Adobe. Кроме того, ExtendScript DOM Premiere Pro не поддерживает прямое применение .prfpset — импортируйте файл в Effects вручную (подробно в README.md)." : "No live Adobe host detected. Note: Premiere Pro ExtendScript DOM does not support direct .prfpset clip application — import manually via the Effects panel (see README.md)."
+	};
+	return {
+		ok: true,
+		mode: "standalone",
+		code: "STANDALONE_RECORDED",
+		message: lang === "ru" ? `Запуск вне Adobe host: «${resource.name}» (.${resource.format}) записан в Recent. Внутри After Effects/Premiere Pro будет вызван реальный адаптер CEP.` : `Standalone mode: "${resource.name}" (.${resource.format}) logged to Recent. Inside After Effects/Premiere Pro the real CEP adapter runs.`
+	};
+}
+async function importAudioToHost(resource, addToTimeline, lang) {
+	const safePath = escapeExtendScriptString(resource.filePath);
+	if (isRunningInAdobeCep()) {
+		const ctx = await getAdobeHostContext();
+		if (ctx.host === "after-effects") {
+			const res = await evalHostScript(`ctAEImportAudio("${safePath}", ${addToTimeline ? "true" : "false"})`);
+			if (res?.ok) return {
+				ok: true,
+				mode: "live-cep",
+				code: "AE_AUDIO_OK",
+				message: res.addedToComp ? lang === "ru" ? `Аудио добавлено в проект и композицию «${res.compName}».` : `Audio imported and added to "${res.compName}".` : lang === "ru" ? "Аудио импортировано в проект After Effects." : "Audio imported into After Effects project."
+			};
+			return {
+				ok: false,
+				mode: "live-cep",
+				code: res?.code ?? "AE_AUDIO_ERROR",
+				message: res?.message ?? (lang === "ru" ? "Ошибка импорта аудио." : "Audio import failed.")
+			};
+		}
+		if (ctx.host === "premiere-pro") {
+			const res = await evalHostScript(`ctPProImportAudio("${safePath}", ${addToTimeline ? "true" : "false"})`);
+			if (res?.ok) return {
+				ok: true,
+				mode: "live-cep",
+				code: "PPRO_AUDIO_OK",
+				message: res.addedToTimeline ? lang === "ru" ? `Аудио добавлено на таймлайн в «${res.sequenceName}».` : `Audio placed on timeline in "${res.sequenceName}".` : lang === "ru" ? "Аудио импортировано в проект Premiere Pro." : "Audio imported into Premiere Pro project."
+			};
+			return {
+				ok: false,
+				mode: "live-cep",
+				code: res?.code ?? "PPRO_AUDIO_ERROR",
+				message: res?.message ?? (lang === "ru" ? "Ошибка импорта аудио." : "Audio import failed.")
+			};
+		}
+	}
+	return {
+		ok: true,
+		mode: "standalone",
+		code: "STANDALONE_AUDIO_LOGGED",
+		message: lang === "ru" ? `Вне Adobe CEP: действие «${addToTimeline ? "На таймлайн" : "В проект"}» для «${resource.name}» сохранено в Recent. При запуске внутри Premiere Pro / After Effects выполняется импорт через ExtendScript.` : `Standalone mode: "${addToTimeline ? "To Timeline" : "To Project"}" for "${resource.name}" logged to Recent. Inside Adobe CEP it calls ExtendScript directly.`
+	};
+}
+function getPrimaryPresetActionLabel(format, lang) {
+	const f = format.toLowerCase();
+	if (f === "aep" || f === "aet") return lang === "ru" ? "Импорт проекта" : "Import Project";
+	if (f === "mogrt") return lang === "ru" ? "На таймлайн" : "Add to Timeline";
+	if (f === "prfpset") return lang === "ru" ? "Инструкция" : "Manual Import";
+	return lang === "ru" ? "Применить" : "Apply";
+}
+async function runQuickAeTool(toolId, lang) {
+	const labels = {
+		null: {
+			ru: "Null-слой",
+			en: "Null layer"
+		},
+		adjustment: {
+			ru: "Adjustment-слой",
+			en: "Adjustment layer"
+		},
+		solid: {
+			ru: "Solid-слой",
+			en: "Solid layer"
+		},
+		precompose: {
+			ru: "Pre-compose",
+			en: "Pre-compose"
+		},
+		"center-anchor": {
+			ru: "Центр якоря",
+			en: "Center anchor"
+		}
+	};
+	if (isRunningInAdobeCep()) {
+		if ((await getAdobeHostContext()).host !== "after-effects") return {
+			ok: false,
+			mode: "live-cep",
+			code: "AE_ONLY_TOOL",
+			message: lang === "ru" ? "Быстрые инструменты слоёв доступны только внутри Adobe After Effects." : "Quick layer tools are available inside Adobe After Effects only."
+		};
+		const res = await evalHostScript(`ctAEQuickTool("${toolId}")`);
+		if (res?.ok) return {
+			ok: true,
+			mode: "live-cep",
+			code: "AE_TOOL_OK",
+			message: lang === "ru" ? `Готово: ${labels[toolId].ru}${res.compName ? ` в «${res.compName}»` : ""}.` : `Done: ${labels[toolId].en}${res.compName ? ` in "${res.compName}"` : ""}.`
+		};
+		return {
+			ok: false,
+			mode: "live-cep",
+			code: res?.code ?? "AE_TOOL_ERROR",
+			message: res?.message ?? (lang === "ru" ? "Не удалось выполнить действие в After Effects." : "Could not run tool in After Effects.")
+		};
+	}
+	return {
+		ok: true,
+		mode: "standalone",
+		code: "STANDALONE_TOOL",
+		message: lang === "ru" ? `Инструмент «${labels[toolId].ru}» работает напрямую внутри After Effects через ExtendScript.` : `"${labels[toolId].en}" runs directly inside After Effects via ExtendScript.`
+	};
+}
+// src/components/PresetCard.tsx
+function PresetCard({ resource, isFavorite, language, gifAutoplay, gifMaxSizeMb, compact = false, onSelect, onApply, onToggleFavorite }) {
+	const actionLabel = getPrimaryPresetActionLabel(resource.format, language);
+	return /* @__PURE__ */ import_jsx_runtime.jsxs("article", {
+		className: "group flex flex-col overflow-hidden rounded-xl border border-[#242035] bg-[#13111C] transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/50 hover:shadow-[0_10px_28px_-14px_rgba(139,92,246,0.45)]",
+		children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+			className: "relative overflow-hidden bg-[#0E0C14]",
+			children: [
+				/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+					type: "button",
+					onClick: () => onSelect(resource),
+					className: "block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-violet-500",
+					children: /* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
+						resource,
+						gifAutoplay,
+						gifMaxSizeMb,
+						className: `${compact ? "aspect-[16/10]" : "aspect-[4/3]"} w-full transition-transform duration-300 group-hover:scale-[1.03]`
+					})
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+					className: "pointer-events-none absolute bottom-1.5 left-1.5 rounded bg-black/75 px-1.5 py-0.5 font-mono text-[9px] font-medium uppercase tracking-wide text-zinc-200 backdrop-blur-sm",
+					children: resource.format
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+					type: "button",
+					onClick: (e) => {
+						e.stopPropagation();
+						onToggleFavorite(resource.id);
+					},
+					"aria-label": isFavorite ? `Remove ${resource.name} from favorites` : `Add ${resource.name} to favorites`,
+					className: `absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-md backdrop-blur-sm transition-all ${isFavorite ? "bg-violet-600/90 text-white opacity-100" : "bg-black/65 text-zinc-200 opacity-0 group-hover:opacity-100 focus-visible:opacity-100 hover:bg-violet-600 hover:text-white"}`,
+					children: /* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
+						className: `h-3 w-3 ${isFavorite ? "fill-white" : ""}`,
+						"aria-hidden": "true"
+					})
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+					type: "button",
+					onClick: (e) => {
+						e.stopPropagation();
+						onApply(resource);
+					},
+					title: actionLabel,
+					"aria-label": `${actionLabel}: ${resource.name}`,
+					className: "absolute bottom-1.5 right-1.5 inline-flex items-center gap-1 rounded-md bg-violet-600 px-2 py-1 text-[10px] font-semibold text-white shadow-lg opacity-0 transition-all duration-150 group-hover:opacity-100 focus-visible:opacity-100 hover:bg-violet-500 active:scale-95",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Play, {
+						className: "h-2.5 w-2.5 fill-white",
+						"aria-hidden": "true"
+					}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: actionLabel })]
+				})
+			]
+		}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+			type: "button",
+			onClick: () => onSelect(resource),
+			className: `flex flex-1 flex-col justify-between text-left ${compact ? "px-2.5 py-2" : "px-3 py-2.5"}`,
+			children: [/* @__PURE__ */ import_jsx_runtime.jsx("h3", {
+				className: `truncate font-display font-semibold text-white transition-colors group-hover:text-violet-200 ${compact ? "text-[13px]" : "text-sm"}`,
+				children: resource.name
+			}), /* @__PURE__ */ import_jsx_runtime.jsxs("p", {
+				className: "mt-0.5 truncate text-[11px] text-zinc-400",
+				children: [
+					resource.category,
+					/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+						"aria-hidden": "true",
+						children: " · "
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: resource.application })
+				]
+			})]
+		})]
+	});
+}
 // src/components/HomeView.tsx
-function HomeView({ language, resources, favorites, recent, gifAutoplay, gifMaxSizeMb, onNavigate, onQuickSearch, onSelectPreset, onPlayAudio }) {
+function HomeView({ language, resources, favorites, recent, gifAutoplay, gifMaxSizeMb, playingId, isPlaying, onNavigate, onQuickSearch, onSelectPreset, onApplyPreset, onToggleFavorite, onPlayAudio, onImportAudio }) {
 	const t = getTranslations(language);
-	const available = resources.filter((r) => r.status !== "missing");
-	const presetsCount = available.filter((r) => r.type === "preset").length;
-	const sfxCount = available.filter((r) => r.type === "sfx").length;
-	const musicCount = available.filter((r) => r.type === "music").length;
-	const byId = new Map(resources.map((r) => [r.id, r]));
-	const recentItems = recent.map((entry) => ({
+	const [heroCategory, setHeroCategory] = import_react.useState("All");
+	const favSet = import_react.useMemo(() => new Set(favorites), [favorites]);
+	const available = import_react.useMemo(() => resources.filter((r) => r.status !== "missing"), [resources]);
+	const presets = import_react.useMemo(() => {
+		return [...available.filter((r) => r.type === "preset")].sort((a, b) => Number(Boolean(b.previewUrl)) - Number(Boolean(a.previewUrl)));
+	}, [available]);
+	const allSfxCount = import_react.useMemo(() => available.filter((r) => r.type === "sfx").length, [available]);
+	const sfxItems = import_react.useMemo(() => available.filter((r) => r.type === "sfx").slice(0, 6), [available]);
+	const musicCount = import_react.useMemo(() => available.filter((r) => r.type === "music").length, [available]);
+	const categories = import_react.useMemo(() => {
+		const set = /* @__PURE__ */ new Set();
+		for (const p of presets) set.add(p.category);
+		return Array.from(set).sort();
+	}, [presets]);
+	const filteredPresets = import_react.useMemo(() => {
+		if (heroCategory === "All") return presets;
+		return presets.filter((p) => p.category === heroCategory);
+	}, [presets, heroCategory]);
+	const byId = import_react.useMemo(() => new Map(resources.map((r) => [r.id, r])), [resources]);
+	const recentItems = import_react.useMemo(() => recent.map((entry) => ({
 		entry,
 		resource: byId.get(entry.resourceId)
-	})).filter((pair) => Boolean(pair.resource)).slice(0, 6);
-	const favItems = favorites.map((id) => byId.get(id)).filter((item) => Boolean(item)).slice(0, 6);
-	const quickCards = [
-		{
-			section: "presets",
-			title: "Presets",
-			detail: `${presetsCount} ${t.home.resourcesCount}`,
-			icon: Layers,
-			accent: "from-violet-600/20 to-indigo-600/10"
-		},
-		{
-			section: "sfx",
-			title: "SFX",
-			detail: `${sfxCount} ${t.home.resourcesCount}`,
-			icon: AudioWaveform,
-			accent: "from-purple-600/20 to-fuchsia-600/10"
-		},
-		{
-			section: "music",
-			title: "Music",
-			detail: `${musicCount} ${t.home.resourcesCount}`,
-			icon: Music2,
-			accent: "from-indigo-600/20 to-violet-600/10"
-		},
-		{
-			section: "subtitles",
-			title: "Auto Subtitles",
-			detail: "Whisper · SRT / VTT",
-			icon: Captions,
-			accent: "from-violet-500/20 to-purple-700/10"
-		}
-	];
-	const handleOpenResource = (item) => {
-		if (item.type === "preset") onSelectPreset(item);
-		else onPlayAudio(item);
-	};
+	})).filter((pair) => Boolean(pair.resource)).slice(0, 6), [recent, byId]);
+	const favPresets = import_react.useMemo(() => favorites.map((id) => byId.get(id)).filter((item) => Boolean(item && item.type === "preset")).slice(0, 4), [favorites, byId]);
+	const heroThumbs = import_react.useMemo(() => presets.filter((p) => p.previewUrl).slice(0, 3), [presets]);
+	const searchPlaceholder = language === "ru" ? "Поиск пресета, SFX, LUT, .aep..." : "Search presets, SFX, LUT, .aep...";
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-		className: "space-y-8 ct-animate-fade-up",
+		className: "space-y-4 sm:space-y-5 ct-animate-fade-up",
 		children: [
-			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("h1", {
-					className: "font-display text-2xl font-semibold tracking-tight text-white sm:text-3xl",
-					children: t.home.greeting
-				}), /* @__PURE__ */ import_jsx_runtime.jsx("p", {
-					className: "mt-1 text-sm text-zinc-400",
-					children: t.home.subtitle
-				})] }), /* @__PURE__ */ import_jsx_runtime.jsxs("form", {
-					onSubmit: (e) => {
-						e.preventDefault();
-						const fd = new FormData(e.currentTarget);
-						onQuickSearch(String(fd.get("q") ?? ""));
-					},
-					className: "relative w-full lg:max-w-md",
-					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Search, {
-						className: "pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500",
+			/* @__PURE__ */ import_jsx_runtime.jsxs("section", {
+				className: "relative overflow-hidden rounded-xl border border-[#2A2442] bg-[#120F1C] px-4 py-4 sm:px-6 sm:py-5",
+				children: [
+					heroThumbs.length > 0 && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "pointer-events-none absolute inset-0 overflow-hidden opacity-25",
+						"aria-hidden": "true",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+							className: "grid h-full w-full grid-cols-3 gap-2 blur-md scale-110",
+							children: heroThumbs.map((thumb) => /* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
+								resource: thumb,
+								gifAutoplay: false,
+								gifMaxSizeMb,
+								forceActive: true,
+								className: "h-full w-full"
+							}, thumb.id))
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#0D0B14] via-[#120F1C]/82 to-[#120F1C]/75" })]
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "pointer-events-none absolute -top-20 left-1/2 h-44 w-[28rem] -translate-x-1/2 rounded-full bg-violet-600/20 blur-3xl",
 						"aria-hidden": "true"
-					}), /* @__PURE__ */ import_jsx_runtime.jsx("input", {
-						name: "q",
-						type: "search",
-						placeholder: t.home.searchPlaceholder,
-						"aria-label": t.home.searchPlaceholder,
-						className: "w-full rounded-xl border border-[#28243B] bg-[#13111C] py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-zinc-500 transition-colors focus:border-violet-500 focus:outline-none"
-					})]
-				})]
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "relative mx-auto flex max-w-2xl flex-col items-center text-center",
+						children: [
+							/* @__PURE__ */ import_jsx_runtime.jsx("h1", {
+								className: "font-display text-lg font-bold tracking-tight text-white sm:text-2xl",
+								children: language === "ru" ? "Начни создавать" : "Start creating"
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsx("p", {
+								className: "mt-0.5 text-[11px] text-zinc-300 sm:text-xs",
+								children: language === "ru" ? `${pluralizeRu(presets.length, "пресет", "пресета", "пресетов")} · ${allSfxCount} SFX · ${pluralizeRu(musicCount, "трек", "трека", "треков")} — всё локально, в один клик` : `${presets.length} presets · ${allSfxCount} SFX · ${musicCount} tracks — all local, one click`
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsxs("form", {
+								onSubmit: (e) => {
+									e.preventDefault();
+									const fd = new FormData(e.currentTarget);
+									onQuickSearch(String(fd.get("q") ?? ""));
+								},
+								className: "mt-3 flex w-full max-w-lg items-center gap-1.5 rounded-xl border border-[#342D52] bg-[#0B0912]/85 p-1 backdrop-blur-md transition-colors focus-within:border-violet-500",
+								children: [
+									/* @__PURE__ */ import_jsx_runtime.jsx(Search, {
+										className: "ml-2 h-3.5 w-3.5 shrink-0 text-zinc-400",
+										"aria-hidden": "true"
+									}),
+									/* @__PURE__ */ import_jsx_runtime.jsx("input", {
+										name: "q",
+										type: "search",
+										placeholder: searchPlaceholder,
+										"aria-label": searchPlaceholder,
+										className: "min-w-0 flex-1 bg-transparent py-1 text-xs text-white placeholder:text-zinc-500 focus:outline-none sm:text-sm"
+									}),
+									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+										type: "submit",
+										className: "shrink-0 rounded-lg bg-violet-600 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-violet-500 whitespace-nowrap",
+										children: language === "ru" ? "Найти" : "Search"
+									})
+								]
+							})
+						]
+					})
+				]
+			}),
+			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+				className: "no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5",
+				children: [
+					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: () => setHeroCategory("All"),
+						className: `inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors whitespace-nowrap ${heroCategory === "All" ? "bg-violet-600 text-white" : "border border-[#262238] bg-[#13111C] text-zinc-300 hover:border-violet-500/40 hover:text-white"}`,
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Layers, {
+							className: "h-3 w-3",
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: language === "ru" ? "Все" : "All" })]
+					}),
+					categories.map((cat) => /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+						type: "button",
+						onClick: () => setHeroCategory(cat),
+						className: `shrink-0 rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors whitespace-nowrap ${heroCategory === cat ? "bg-violet-600 text-white" : "border border-[#262238] bg-[#13111C] text-zinc-300 hover:border-violet-500/40 hover:text-white"}`,
+						children: cat
+					}, cat)),
+					/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "mx-0.5 h-3.5 w-px shrink-0 bg-[#272338]",
+						"aria-hidden": "true"
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: () => onNavigate("sfx"),
+						className: "inline-flex shrink-0 items-center gap-1 rounded-lg border border-[#262238] bg-[#13111C] px-2.5 py-1 text-[11px] font-medium text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white whitespace-nowrap",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(AudioWaveform, {
+							className: "h-3 w-3 text-violet-300",
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "SFX" })]
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: () => onNavigate("music"),
+						className: "inline-flex shrink-0 items-center gap-1 rounded-lg border border-[#262238] bg-[#13111C] px-2.5 py-1 text-[11px] font-medium text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white whitespace-nowrap",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Music2, {
+							className: "h-3 w-3 text-violet-300",
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Music" })]
+					}),
+					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: () => onNavigate("subtitles"),
+						className: "inline-flex shrink-0 items-center gap-1 rounded-lg border border-[#262238] bg-[#13111C] px-2.5 py-1 text-[11px] font-medium text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white whitespace-nowrap",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Captions, {
+							className: "h-3 w-3 text-violet-300",
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: language === "ru" ? "Титры" : "Subtitles" })]
+					})
+				]
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsxs("section", {
-				"aria-labelledby": "home-quick-heading",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsx("h2", {
-					id: "home-quick-heading",
-					className: "mb-3.5 text-sm font-medium text-zinc-300",
-					children: t.home.quickAccess
+				"aria-labelledby": "home-gallery-heading",
+				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "mb-2.5 flex items-center justify-between gap-2",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx("h2", {
+						id: "home-gallery-heading",
+						className: "font-display text-sm font-semibold text-white sm:text-base",
+						children: heroCategory === "All" ? language === "ru" ? "Пресеты и шаблоны" : "Presets & Templates" : heroCategory
+					}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: () => onNavigate("presets"),
+						className: "inline-flex items-center gap-1 text-xs font-medium text-violet-300 transition-colors hover:text-violet-200 whitespace-nowrap",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: t.home.viewAll }), /* @__PURE__ */ import_jsx_runtime.jsx(ArrowRight, {
+							className: "h-3.5 w-3.5",
+							"aria-hidden": "true"
+						})]
+					})]
+				}), filteredPresets.length === 0 ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+					className: "rounded-xl border border-dashed border-[#2A263E] bg-[#13111C]/60 px-5 py-8 text-center text-sm text-zinc-400",
+					children: t.presets.empty
+				}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+					className: "grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4",
+					children: filteredPresets.slice(0, 8).map((item) => /* @__PURE__ */ import_jsx_runtime.jsx(PresetCard, {
+						resource: item,
+						isFavorite: favSet.has(item.id),
+						language,
+						gifAutoplay,
+						gifMaxSizeMb,
+						compact: true,
+						onSelect: onSelectPreset,
+						onApply: onApplyPreset,
+						onToggleFavorite
+					}, item.id))
+				})]
+			}),
+			favPresets.length > 0 && /* @__PURE__ */ import_jsx_runtime.jsxs("section", {
+				"aria-labelledby": "home-favorites-heading",
+				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "mb-3.5 flex items-center justify-between",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("h2", {
+						id: "home-favorites-heading",
+						className: "inline-flex items-center gap-2 font-display text-base font-semibold text-white",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
+							className: "h-4 w-4 text-violet-400",
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: t.home.favoritesTitle })]
+					}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+						type: "button",
+						onClick: () => onNavigate("favorites"),
+						className: "text-xs font-medium text-violet-300 hover:text-violet-200",
+						children: t.home.viewAll
+					})]
 				}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-					className: "grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-4",
-					children: quickCards.map((card) => {
-						const Icon = card.icon;
-						return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-							type: "button",
-							onClick: () => onNavigate(card.section),
-							className: `group flex flex-col justify-between rounded-xl border border-[#252137] bg-gradient-to-br ${card.accent} bg-[#13111C] p-5 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/45 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500`,
-							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "flex w-full items-center justify-between",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Icon, {
-									className: "h-5 w-5 text-violet-300",
-									"aria-hidden": "true"
-								}), /* @__PURE__ */ import_jsx_runtime.jsx(ArrowRight, {
-									className: "h-4 w-4 text-zinc-500 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-violet-300",
-									"aria-hidden": "true"
-								})]
-							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "mt-6",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "block font-display text-base font-semibold text-white",
-									children: card.title
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "mt-0.5 block font-mono text-xs tabular-nums text-zinc-400",
-									children: card.detail
-								})]
-							})]
-						}, card.section);
-					})
+					className: "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4",
+					children: favPresets.map((item) => /* @__PURE__ */ import_jsx_runtime.jsx(PresetCard, {
+						resource: item,
+						isFavorite: true,
+						language,
+						gifAutoplay,
+						gifMaxSizeMb,
+						compact: true,
+						onSelect: onSelectPreset,
+						onApply: onApplyPreset,
+						onToggleFavorite
+					}, item.id))
 				})]
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "grid grid-cols-1 gap-8 xl:grid-cols-2",
+				className: "grid grid-cols-1 gap-6 xl:grid-cols-2",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("section", {
+					"aria-labelledby": "home-sfx-heading",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "mb-3.5 flex items-center justify-between",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("h2", {
+							id: "home-sfx-heading",
+							className: "inline-flex items-center gap-2 font-display text-base font-semibold text-white",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(AudioWaveform, {
+								className: "h-4 w-4 text-violet-400",
+								"aria-hidden": "true"
+							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: language === "ru" ? "Быстрые SFX" : "Quick SFX" })]
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+							type: "button",
+							onClick: () => onNavigate("sfx"),
+							className: "text-xs font-medium text-violet-300 hover:text-violet-200",
+							children: t.home.viewAll
+						})]
+					}), sfxItems.length === 0 ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "rounded-xl border border-dashed border-[#2A263E] bg-[#13111C]/60 px-5 py-8 text-center text-sm text-zinc-400",
+						children: t.audio.emptySfx
+					}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "divide-y divide-[#201C30] overflow-hidden rounded-xl border border-[#242035] bg-[#13111C]",
+						children: sfxItems.map((item) => {
+							const active = playingId === item.id && isPlaying;
+							return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								className: "flex items-center gap-3 px-3.5 py-2.5 transition-colors hover:bg-[#1A1727]",
+								children: [
+									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+										type: "button",
+										onClick: () => onPlayAudio(item),
+										"aria-label": active ? `Pause ${item.name}` : `Play ${item.name}`,
+										className: `flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors ${active ? "bg-violet-600 text-white" : "bg-[#201C30] text-violet-200 hover:bg-violet-600 hover:text-white"}`,
+										children: active ? /* @__PURE__ */ import_jsx_runtime.jsx(Pause, {
+											className: "h-3.5 w-3.5",
+											"aria-hidden": "true"
+										}) : /* @__PURE__ */ import_jsx_runtime.jsx(Play, {
+											className: "ml-0.5 h-3.5 w-3.5",
+											"aria-hidden": "true"
+										})
+									}),
+									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "min-w-0 flex-1",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "block truncate text-sm font-medium text-white",
+											children: item.name
+										}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+											className: "block truncate font-mono text-[11px] tabular-nums text-zinc-400",
+											children: [
+												item.category,
+												" · ",
+												formatDuration(item.durationSec)
+											]
+										})]
+									}),
+									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+										type: "button",
+										onClick: () => onImportAudio(item, true),
+										title: t.audio.addToTimeline,
+										"aria-label": `${t.audio.addToTimeline}: ${item.name}`,
+										className: "inline-flex shrink-0 items-center gap-1 rounded-lg bg-violet-600/85 px-2.5 py-1.5 text-[11px] font-medium text-white transition-colors hover:bg-violet-500 whitespace-nowrap",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Upload, {
+											className: "h-3 w-3",
+											"aria-hidden": "true"
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "hidden sm:inline",
+											children: t.audio.addToTimeline
+										})]
+									})
+								]
+							}, item.id);
+						})
+					})]
+				}), /* @__PURE__ */ import_jsx_runtime.jsxs("section", {
 					"aria-labelledby": "home-recent-heading",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						className: "mb-3.5 flex items-center justify-between",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("h2", {
 							id: "home-recent-heading",
-							className: "inline-flex items-center gap-2 text-sm font-medium text-zinc-200",
+							className: "inline-flex items-center gap-2 font-display text-base font-semibold text-white",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx(History, {
 								className: "h-4 w-4 text-violet-400",
 								"aria-hidden": "true"
@@ -14270,18 +14961,18 @@ function HomeView({ language, resources, favorites, recent, gifAutoplay, gifMaxS
 						className: "rounded-xl border border-dashed border-[#2A263E] bg-[#13111C]/60 px-5 py-8 text-center text-sm text-zinc-400",
 						children: t.home.emptyRecent
 					}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "divide-y divide-[#201C30] rounded-xl border border-[#242035] bg-[#13111C]",
+						className: "divide-y divide-[#201C30] overflow-hidden rounded-xl border border-[#242035] bg-[#13111C]",
 						children: recentItems.map(({ entry, resource }) => /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 							type: "button",
-							onClick: () => handleOpenResource(resource),
-							className: "flex w-full items-center gap-3.5 px-4 py-3 text-left transition-colors hover:bg-[#1B1829]",
+							onClick: () => resource.type === "preset" ? onSelectPreset(resource) : onPlayAudio(resource),
+							className: "flex w-full items-center gap-3 px-3.5 py-2.5 text-left transition-colors hover:bg-[#1B1829]",
 							children: [resource.type === "preset" ? /* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
 								resource,
 								gifAutoplay,
 								gifMaxSizeMb,
-								className: "h-10 w-14 shrink-0 rounded-md"
+								className: "h-9 w-14 shrink-0 rounded-md"
 							}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "flex h-10 w-14 shrink-0 items-center justify-center rounded-md bg-[#1D192B] text-violet-300",
+								className: "flex h-9 w-14 shrink-0 items-center justify-center rounded-md bg-[#1D192B] text-violet-300",
 								children: resource.type === "sfx" ? /* @__PURE__ */ import_jsx_runtime.jsx(AudioWaveform, { className: "h-4 w-4" }) : /* @__PURE__ */ import_jsx_runtime.jsx(Music2, { className: "h-4 w-4" })
 							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 								className: "min-w-0 flex-1",
@@ -14301,56 +14992,18 @@ function HomeView({ language, resources, favorites, recent, gifAutoplay, gifMaxS
 							})]
 						}, `${resource.id}-${entry.usedAt}`))
 					})]
-				}), /* @__PURE__ */ import_jsx_runtime.jsxs("section", {
-					"aria-labelledby": "home-favorites-heading",
-					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "mb-3.5 flex items-center justify-between",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("h2", {
-							id: "home-favorites-heading",
-							className: "inline-flex items-center gap-2 text-sm font-medium text-zinc-200",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
-								className: "h-4 w-4 text-violet-400",
-								"aria-hidden": "true"
-							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: t.home.favoritesTitle })]
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: () => onNavigate("favorites"),
-							className: "text-xs font-medium text-violet-300 hover:text-violet-200",
-							children: t.home.viewAll
-						})]
-					}), favItems.length === 0 ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "rounded-xl border border-dashed border-[#2A263E] bg-[#13111C]/60 px-5 py-8 text-center text-sm text-zinc-400",
-						children: t.home.emptyFavorites
-					}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "grid grid-cols-1 gap-3 sm:grid-cols-2",
-						children: favItems.map((item) => /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-							type: "button",
-							onClick: () => handleOpenResource(item),
-							className: "group flex items-center gap-3 rounded-xl border border-[#242035] bg-[#13111C] p-3 text-left transition-colors hover:border-violet-500/40 hover:bg-[#1B1829]",
-							children: [item.type === "preset" ? /* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
-								resource: item,
-								gifAutoplay,
-								gifMaxSizeMb,
-								className: "h-12 w-16 shrink-0 rounded-lg"
-							}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "flex h-12 w-16 shrink-0 items-center justify-center rounded-lg bg-[#1D192B] text-violet-300",
-								children: item.type === "sfx" ? /* @__PURE__ */ import_jsx_runtime.jsx(AudioWaveform, { className: "h-5 w-5" }) : /* @__PURE__ */ import_jsx_runtime.jsx(Music2, { className: "h-5 w-5" })
-							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "min-w-0 flex-1",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "block truncate text-sm font-medium text-white",
-									children: item.name
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "mt-0.5 block truncate text-xs text-zinc-400",
-									children: item.type === "preset" ? `${item.category} · .${item.format}` : `${formatDuration(item.durationSec)} · .${item.format}`
-								})]
-							})]
-						}, item.id))
-					})]
 				})]
 			})
 		]
 	});
+}
+function pluralizeRu(count, one, few, many) {
+	const mod100 = Math.abs(count) % 100;
+	const mod10 = mod100 % 10;
+	if (mod100 > 10 && mod100 < 20) return `${count} ${many}`;
+	if (mod10 > 1 && mod10 < 5) return `${count} ${few}`;
+	if (mod10 === 1) return `${count} ${one}`;
+	return `${count} ${many}`;
 }
 // src/core/search.ts
 function matchesAppFilter(resource, appFilter) {
@@ -14424,12 +15077,18 @@ var PRESET_CATEGORIES = [
 	"Other"
 ];
 // src/components/PresetsView.tsx
-function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifMaxSizeMb, onSelectPreset, onToggleFavorite }) {
+var GRID_CLASS = {
+	compact: "grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-5 2xl:grid-cols-6",
+	standard: "grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5",
+	large: "grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+};
+function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifMaxSizeMb, onSelectPreset, onApplyPreset, onToggleFavorite }) {
 	const t = getTranslations(language);
 	const [query, setQuery] = import_react.useState("");
 	const [category, setCategory] = import_react.useState("All");
 	const [appFilter, setAppFilter] = import_react.useState("All");
 	const [scope, setScope] = import_react.useState("all");
+	const [density, setDensity] = import_react.useState("standard");
 	const favSet = import_react.useMemo(() => new Set(favorites), [favorites]);
 	const recentSet = import_react.useMemo(() => new Set(recent.map((r) => r.resourceId)), [recent]);
 	const filtered = import_react.useMemo(() => {
@@ -14439,9 +15098,7 @@ function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifM
 			app: appFilter,
 			category
 		});
-		if (scope === "favorites") return base.filter((r) => favSet.has(r.id));
-		if (scope === "recent") return base.filter((r) => recentSet.has(r.id));
-		return base;
+		return [...scope === "favorites" ? base.filter((r) => favSet.has(r.id)) : scope === "recent" ? base.filter((r) => recentSet.has(r.id)) : base].sort((a, b) => Number(Boolean(b.previewUrl)) - Number(Boolean(a.previewUrl)));
 	}, [
 		resources,
 		query,
@@ -14452,20 +15109,34 @@ function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifM
 		recentSet
 	]);
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-		className: "space-y-6 ct-animate-fade-up",
+		className: "space-y-5 ct-animate-fade-up",
 		children: [
 			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("h1", {
-					className: "font-display text-2xl font-semibold text-white",
-					children: t.presets.title
-				}), /* @__PURE__ */ import_jsx_runtime.jsx("p", {
-					className: "mt-1 text-sm text-zinc-400",
-					children: t.presets.subtitle
-				})] }), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-					className: "flex flex-wrap items-center gap-2",
-					children: /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "flex items-center gap-1 rounded-lg border border-[#262238] bg-[#13111C] p-1",
+				className: "flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between",
+				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "min-w-0",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("h1", {
+						className: "font-display text-xl font-semibold text-white sm:text-2xl",
+						children: [
+							t.presets.title,
+							" ",
+							/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+								className: "font-mono text-xs font-normal text-zinc-500",
+								children: [
+									"(",
+									filtered.length,
+									")"
+								]
+							})
+						]
+					}), /* @__PURE__ */ import_jsx_runtime.jsx("p", {
+						className: "mt-0.5 truncate text-xs text-zinc-400 sm:text-sm",
+						children: t.presets.subtitle
+					})]
+				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "flex shrink-0 items-center gap-1.5",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "flex items-center gap-0.5 rounded-lg border border-[#262238] bg-[#13111C] p-0.5",
 						children: [
 							"all",
 							"favorites",
@@ -14473,24 +15144,63 @@ function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifM
 						].map((item) => /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 							type: "button",
 							onClick: () => setScope(item),
-							className: `inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap ${scope === item ? "bg-violet-600 text-white" : "text-zinc-400 hover:text-white"}`,
+							className: `inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-medium transition-colors whitespace-nowrap ${scope === item ? "bg-violet-600 text-white" : "text-zinc-400 hover:text-white"}`,
 							children: [
 								item === "favorites" && /* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
-									className: "h-3.5 w-3.5",
+									className: "h-3 w-3",
 									"aria-hidden": "true"
 								}),
 								item === "recent" && /* @__PURE__ */ import_jsx_runtime.jsx(History, {
-									className: "h-3.5 w-3.5",
+									className: "h-3 w-3",
 									"aria-hidden": "true"
 								}),
-								/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: item === "all" ? language === "ru" ? "Все" : "All" : item === "favorites" ? "Favorites" : "Recent" })
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: item === "all" ? language === "ru" ? "Все" : "All" : item === "favorites" ? "Fav" : "Recent" })
 							]
 						}, item))
-					})
+					}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "flex items-center gap-0.5 rounded-lg border border-[#262238] bg-[#13111C] p-1",
+						role: "group",
+						"aria-label": language === "ru" ? "Размер карточек" : "Card size",
+						children: [
+							/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+								type: "button",
+								onClick: () => setDensity("compact"),
+								title: language === "ru" ? "Компактно" : "Compact",
+								"aria-pressed": density === "compact",
+								className: `rounded-md p-1.5 transition-colors ${density === "compact" ? "bg-violet-600 text-white" : "text-zinc-400 hover:text-white"}`,
+								children: /* @__PURE__ */ import_jsx_runtime.jsx(Grid3x3, {
+									className: "h-3.5 w-3.5",
+									"aria-hidden": "true"
+								})
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+								type: "button",
+								onClick: () => setDensity("standard"),
+								title: language === "ru" ? "Обычно" : "Standard",
+								"aria-pressed": density === "standard",
+								className: `rounded-md p-1.5 transition-colors ${density === "standard" ? "bg-violet-600 text-white" : "text-zinc-400 hover:text-white"}`,
+								children: /* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, {
+									className: "h-3.5 w-3.5",
+									"aria-hidden": "true"
+								})
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+								type: "button",
+								onClick: () => setDensity("large"),
+								title: language === "ru" ? "Крупно" : "Large",
+								"aria-pressed": density === "large",
+								className: `rounded-md p-1.5 transition-colors ${density === "large" ? "bg-violet-600 text-white" : "text-zinc-400 hover:text-white"}`,
+								children: /* @__PURE__ */ import_jsx_runtime.jsx(Grid2x2, {
+									className: "h-3.5 w-3.5",
+									"aria-hidden": "true"
+								})
+							})
+						]
+					})]
 				})]
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "flex flex-col gap-3 lg:flex-row lg:items-center",
+				className: "flex flex-col gap-3 sm:flex-row sm:items-center",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "relative flex-1",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Search, {
@@ -14547,59 +15257,18 @@ function PresetsView({ language, resources, favorites, recent, gifAutoplay, gifM
 				className: "rounded-xl border border-dashed border-[#2A263E] bg-[#13111C]/60 px-6 py-12 text-center text-sm text-zinc-400",
 				children: t.presets.empty
 			}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-				className: "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4",
-				children: filtered.map((item) => {
-					const isFav = favSet.has(item.id);
-					return /* @__PURE__ */ import_jsx_runtime.jsxs("article", {
-						className: "group flex flex-col overflow-hidden rounded-xl border border-[#242035] bg-[#13111C] transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/45",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: () => onSelectPreset(item),
-							className: "block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-violet-500",
-							children: /* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
-								resource: item,
-								gifAutoplay,
-								gifMaxSizeMb,
-								className: "aspect-[4/3] w-full"
-							})
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "flex flex-1 flex-col justify-between p-4",
-							children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "flex items-start justify-between gap-2",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-									type: "button",
-									onClick: () => onSelectPreset(item),
-									className: "min-w-0 flex-1 text-left",
-									children: [/* @__PURE__ */ import_jsx_runtime.jsx("h3", {
-										className: "truncate font-display text-sm font-semibold text-white group-hover:text-violet-200 transition-colors",
-										children: item.name
-									}), /* @__PURE__ */ import_jsx_runtime.jsxs("p", {
-										className: "mt-1 truncate text-xs text-zinc-400",
-										children: [
-											item.category,
-											" · ",
-											item.application,
-											" · ",
-											/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
-												className: "font-mono",
-												children: [".", item.format]
-											})
-										]
-									})]
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-									type: "button",
-									onClick: () => onToggleFavorite(item.id),
-									"aria-label": isFav ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`,
-									className: "shrink-0 rounded-lg p-1.5 text-zinc-500 transition-colors hover:bg-[#1E1A2E] hover:text-violet-300",
-									children: /* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
-										className: `h-4 w-4 ${isFav ? "fill-violet-400 text-violet-400" : ""}`,
-										"aria-hidden": "true"
-									})
-								})]
-							})
-						})]
-					}, item.id);
-				})
+				className: `grid ${GRID_CLASS[density]}`,
+				children: filtered.map((item) => /* @__PURE__ */ import_jsx_runtime.jsx(PresetCard, {
+					resource: item,
+					isFavorite: favSet.has(item.id),
+					language,
+					gifAutoplay,
+					gifMaxSizeMb,
+					compact: density === "compact",
+					onSelect: onSelectPreset,
+					onApply: onApplyPreset,
+					onToggleFavorite
+				}, item.id))
 			})
 		]
 	});
@@ -16375,7 +17044,7 @@ function SettingsView({ language, settings, cacheSizeBytes, hostInfo, onUpdateSe
 	});
 }
 // src/components/PresetDetailDrawer.tsx
-function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMaxSizeMb, onClose, onApply, onToggleFavorite, onSaveMetadata }) {
+function PresetDetailDrawer({ resource, allResources, isFavorite, language, gifAutoplay, gifMaxSizeMb, onClose, onSelectPreset, onApply, onToggleFavorite, onSaveMetadata }) {
 	const t = getTranslations(language);
 	const [editing, setEditing] = import_react.useState(false);
 	const [name, setName] = import_react.useState("");
@@ -16395,7 +17064,23 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 		setApplication(resource.application);
 		setTagsText(resource.tags.join(", "));
 	}, [resource]);
+	import_react.useEffect(() => {
+		if (!resource) return;
+		const onKeyDown = (e) => {
+			if (e.key === "Escape") onClose();
+		};
+		window.addEventListener("keydown", onKeyDown);
+		return () => window.removeEventListener("keydown", onKeyDown);
+	}, [resource, onClose]);
+	const related = import_react.useMemo(() => {
+		if (!resource) return [];
+		return allResources.filter((r) => r.type === "preset" && r.status !== "missing" && r.id !== resource.id).sort((a, b) => {
+			const aSame = a.category === resource.category ? 1 : 0;
+			return (b.category === resource.category ? 1 : 0) - aSame;
+		}).slice(0, 4);
+	}, [allResources, resource]);
 	if (!resource) return null;
+	const primaryAction = getPrimaryPresetActionLabel(resource.format, language);
 	const handleSave = async (e) => {
 		e.preventDefault();
 		setSaving(true);
@@ -16478,9 +17163,9 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 							onClick: () => onApply(resource),
 							className: "flex flex-1 items-center justify-center gap-2 rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-violet-500 whitespace-nowrap",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Play, {
-								className: "h-4 w-4",
+								className: "h-4 w-4 fill-white",
 								"aria-hidden": "true"
-							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: t.presets.applyPreset })]
+							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: primaryAction })]
 						}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 							type: "button",
 							onClick: () => onToggleFavorite(resource.id),
@@ -16489,11 +17174,11 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Heart, {
 								className: `h-4 w-4 ${isFavorite ? "fill-violet-400 text-violet-400" : ""}`,
 								"aria-hidden": "true"
-							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: isFavorite ? t.presets.removeFavorite : t.presets.addFavorite })]
+							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: isFavorite ? language === "ru" ? "В избранном" : "Saved" : language === "ru" ? "В избранное" : "Save" })]
 						})]
 					}),
 					!resource.hasMetadataFile && !editing && /* @__PURE__ */ import_jsx_runtime.jsx("p", {
-						className: "text-xs text-zinc-400 border-b border-[#221E33] pb-3",
+						className: "border-b border-[#221E33] pb-3 text-xs text-zinc-400",
 						children: t.presets.noMetadata
 					}),
 					!editing ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [
@@ -16501,8 +17186,11 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 							className: "text-sm leading-relaxed text-zinc-200",
 							children: resource.description
 						}),
-						/* @__PURE__ */ import_jsx_runtime.jsxs("dl", {
-							className: "divide-y divide-[#201C30] text-sm",
+						/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("h3", {
+							className: "mb-2 text-xs font-medium uppercase tracking-wider text-zinc-500",
+							children: language === "ru" ? "Что внутри" : "What's inside"
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("dl", {
+							className: "divide-y divide-[#201C30] rounded-xl border border-[#221E33] bg-[#0D0B14] px-3.5 text-sm",
 							children: [
 								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 									className: "flex items-center justify-between py-2.5",
@@ -16576,7 +17264,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 									})]
 								})
 							]
-						}),
+						})] }),
 						resource.tags.length > 0 && /* @__PURE__ */ import_jsx_runtime.jsx("p", {
 							className: "text-xs text-zinc-400",
 							children: resource.tags.join(" · ")
@@ -16589,13 +17277,36 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 								className: "h-3.5 w-3.5",
 								"aria-hidden": "true"
 							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: language === "ru" ? "Редактировать JSON метаданные" : "Edit sidecar JSON metadata" })]
+						}),
+						related.length > 0 && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "border-t border-[#221E33] pt-4",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx("h3", {
+								className: "mb-2.5 text-xs font-medium uppercase tracking-wider text-zinc-500",
+								children: language === "ru" ? "Похожие из библиотеки" : "More from your library"
+							}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+								className: "grid grid-cols-2 gap-2.5",
+								children: related.map((item) => /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+									type: "button",
+									onClick: () => onSelectPreset(item),
+									className: "group overflow-hidden rounded-lg border border-[#242035] bg-[#14111D] text-left transition-colors hover:border-violet-500/45",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(LazyPreview, {
+										resource: item,
+										gifAutoplay: false,
+										gifMaxSizeMb,
+										className: "aspect-[16/10] w-full"
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+										className: "block truncate px-2 py-1.5 text-[11px] font-medium text-zinc-200 group-hover:text-violet-200",
+										children: item.name
+									})]
+								}, item.id))
+							})]
 						})
 					] }) : /* @__PURE__ */ import_jsx_runtime.jsxs("form", {
 						onSubmit: handleSave,
 						className: "space-y-3.5",
 						children: [
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-								className: "block text-xs text-zinc-400 mb-1",
+								className: "mb-1 block text-xs text-zinc-400",
 								htmlFor: "meta-name",
 								children: language === "ru" ? "Название" : "Name"
 							}), /* @__PURE__ */ import_jsx_runtime.jsx("input", {
@@ -16607,7 +17318,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 								className: "grid grid-cols-2 gap-3",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-									className: "block text-xs text-zinc-400 mb-1",
+									className: "mb-1 block text-xs text-zinc-400",
 									htmlFor: "meta-author",
 									children: t.presets.authorLabel
 								}), /* @__PURE__ */ import_jsx_runtime.jsx("input", {
@@ -16616,7 +17327,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 									onChange: (e) => setAuthor(e.target.value),
 									className: "w-full rounded-lg border border-[#2D2842] bg-[#0B0A10] px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"
 								})] }), /* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-									className: "block text-xs text-zinc-400 mb-1",
+									className: "mb-1 block text-xs text-zinc-400",
 									htmlFor: "meta-category",
 									children: t.presets.categoryLabel
 								}), /* @__PURE__ */ import_jsx_runtime.jsx("select", {
@@ -16631,7 +17342,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 								})] })]
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-								className: "block text-xs text-zinc-400 mb-1",
+								className: "mb-1 block text-xs text-zinc-400",
 								htmlFor: "meta-app",
 								children: t.presets.appLabel
 							}), /* @__PURE__ */ import_jsx_runtime.jsxs("select", {
@@ -16655,7 +17366,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 								]
 							})] }),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-								className: "block text-xs text-zinc-400 mb-1",
+								className: "mb-1 block text-xs text-zinc-400",
 								htmlFor: "meta-desc",
 								children: language === "ru" ? "Описание" : "Description"
 							}), /* @__PURE__ */ import_jsx_runtime.jsx("textarea", {
@@ -16666,7 +17377,7 @@ function PresetDetailDrawer({ resource, isFavorite, language, gifAutoplay, gifMa
 								className: "w-full rounded-lg border border-[#2D2842] bg-[#0B0A10] px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"
 							})] }),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
-								className: "block text-xs text-zinc-400 mb-1",
+								className: "mb-1 block text-xs text-zinc-400",
 								htmlFor: "meta-tags",
 								children: language === "ru" ? "Теги (через запятую)" : "Tags (comma separated)"
 							}), /* @__PURE__ */ import_jsx_runtime.jsx("input", {
@@ -16781,219 +17492,120 @@ function AudioPlayerBar({ track, isPlaying, currentTime, duration, onTogglePlay,
 		})
 	});
 }
-// src/services/adobeBridge.ts
-function escapeExtendScriptString(value) {
-	return value.replace(/\\/g, "\\\\").replace(/"/g, "\\\"").replace(/\n/g, "\\n").replace(/\r/g, "");
-}
-var cachedIframeBridge = null;
-var bridgeCounter = 0;
-function hasDirectCep() {
-	return typeof window !== "undefined" && Boolean(window.__adobe_cep__);
-}
-function sendBridgeRequest(payload, timeoutMs = 4e3) {
-	return new Promise((resolve) => {
-		if (typeof window === "undefined" || window.parent === window) {
-			resolve(null);
-			return;
-		}
-		const id = `ct-cep-${++bridgeCounter}-${Date.now()}`;
-		const timer = window.setTimeout(() => {
-			window.removeEventListener("message", onMessage);
-			resolve(null);
-		}, timeoutMs);
-		function onMessage(event) {
-			const data = event.data;
-			if (!data || data.channel !== "creative-toolkit-cep" || data.id !== id) return;
-			window.clearTimeout(timer);
-			window.removeEventListener("message", onMessage);
-			resolve(typeof data.result === "string" ? data.result : null);
-		}
-		window.addEventListener("message", onMessage);
-		window.parent.postMessage({
-			channel: "creative-toolkit-cep",
-			id,
-			...payload
-		}, "*");
-	});
-}
-async function detectIframeCepBridge() {
-	if (cachedIframeBridge !== null) return cachedIframeBridge;
-	if (typeof window === "undefined" || window.parent === window) {
-		cachedIframeBridge = false;
-		return false;
+// src/components/QuickToolsMenu.tsx
+var TOOL_ITEMS = [
+	{
+		id: "null",
+		icon: Box,
+		ru: "Null-слой",
+		en: "Null Layer",
+		hintRu: "Создать пустой контроллер",
+		hintEn: "Add empty controller"
+	},
+	{
+		id: "adjustment",
+		icon: SlidersHorizontal,
+		ru: "Adjustment",
+		en: "Adjustment Layer",
+		hintRu: "Корректирующий слой сверху",
+		hintEn: "Add adjustment layer on top"
+	},
+	{
+		id: "solid",
+		icon: Square,
+		ru: "Solid-слой",
+		en: "Solid Layer",
+		hintRu: "Заливка по размеру comp",
+		hintEn: "Dark solid matching comp"
+	},
+	{
+		id: "center-anchor",
+		icon: Crosshair,
+		ru: "Центр якоря",
+		en: "Center Anchor",
+		hintRu: "По центру без сдвига слоя",
+		hintEn: "Center without moving layer"
+	},
+	{
+		id: "precompose",
+		icon: Layers,
+		ru: "Pre-compose",
+		en: "Pre-compose",
+		hintRu: "Обернуть выделенные слои",
+		hintEn: "Wrap selected layers"
 	}
-	const raw = await sendBridgeRequest({ type: "ping" }, 900);
-	try {
-		const parsed = raw ? JSON.parse(raw) : null;
-		cachedIframeBridge = Boolean(parsed?.ok && parsed?.available);
-	} catch {
-		cachedIframeBridge = false;
-	}
-	return cachedIframeBridge;
-}
-function evalHostScript(script) {
-	if (hasDirectCep()) return new Promise((resolve) => {
-		window.__adobe_cep__.evalScript(script, (raw) => {
-			try {
-				resolve(JSON.parse(raw));
-			} catch {
-				resolve(null);
-			}
-		});
-	});
-	return sendBridgeRequest({
-		type: "evalScript",
-		script
-	}).then((raw) => {
-		if (!raw) return null;
-		try {
-			return JSON.parse(raw);
-		} catch {
-			return null;
-		}
-	});
-}
-function isRunningInAdobeCep() {
-	return hasDirectCep() || cachedIframeBridge === true;
-}
-async function getAdobeHostContext() {
-	if (!(hasDirectCep() || await detectIframeCepBridge())) return {
-		host: "standalone",
-		appName: "Standalone Browser Preview",
-		appVersion: "CEP Ready",
-		isLiveCep: false,
-		activeTargetName: null,
-		selectionCount: 0
-	};
-	const info = await evalHostScript("ctGetHostInfo()");
-	if (!info || !info.ok) return {
-		host: "standalone",
-		appName: "CEP Host (unavailable)",
-		appVersion: "unknown",
-		isLiveCep: true,
-		activeTargetName: null,
-		selectionCount: 0
-	};
-	if (info.host === "after-effects") {
-		const ctx = await evalHostScript("ctAEGetContext()");
-		return {
-			host: "after-effects",
-			appName: info.appName,
-			appVersion: info.appVersion,
-			isLiveCep: true,
-			activeTargetName: ctx?.compName ?? null,
-			selectionCount: ctx?.selectedLayerCount ?? 0
+];
+function QuickToolsMenu({ language, onRunTool }) {
+	const [open, setOpen] = import_react.useState(false);
+	const containerRef = import_react.useRef(null);
+	import_react.useEffect(() => {
+		if (!open) return;
+		const onPointerDown = (e) => {
+			if (containerRef.current && !containerRef.current.contains(e.target)) setOpen(false);
 		};
-	}
-	if (info.host === "premiere-pro") {
-		const ctx = await evalHostScript("ctPProGetContext()");
-		return {
-			host: "premiere-pro",
-			appName: info.appName,
-			appVersion: info.appVersion,
-			isLiveCep: true,
-			activeTargetName: ctx?.sequenceName ?? null,
-			selectionCount: ctx?.selectedClipCount ?? 0
+		const onKeyDown = (e) => {
+			if (e.key === "Escape") setOpen(false);
 		};
-	}
-	return {
-		host: "standalone",
-		appName: info.appName,
-		appVersion: info.appVersion,
-		isLiveCep: true,
-		activeTargetName: null,
-		selectionCount: 0
-	};
-}
-async function applyPresetToHost(resource, lang) {
-	const safePath = escapeExtendScriptString(resource.filePath);
-	if (isRunningInAdobeCep()) {
-		const ctx = await getAdobeHostContext();
-		if (ctx.host === "after-effects") {
-			const res = await evalHostScript(`ctAEApplyPreset("${safePath}")`);
-			if (res?.ok) return {
-				ok: true,
-				mode: "live-cep",
-				code: "AE_APPLIED",
-				message: lang === "ru" ? `Пресет применён к ${res.appliedCount ?? 1} слою(ям) в композиции «${res.compName}».` : `Preset applied to ${res.appliedCount ?? 1} layer(s) in "${res.compName}".`
-			};
-			return {
-				ok: false,
-				mode: "live-cep",
-				code: res?.code ?? "AE_ERROR",
-				message: res?.message ?? (lang === "ru" ? "Не удалось применить пресет в After Effects." : "Failed to apply preset in After Effects.")
-			};
-		}
-		if (ctx.host === "premiere-pro") {
-			const res = await evalHostScript(`ctPProApplyResource("${safePath}")`);
-			if (res?.ok) return {
-				ok: true,
-				mode: "live-cep",
-				code: "PPRO_APPLIED",
-				message: lang === "ru" ? `MOGRT добавлен на таймлайн в «${res.sequenceName}».` : `MOGRT inserted into sequence "${res.sequenceName}".`
-			};
-			return {
-				ok: false,
-				mode: "live-cep",
-				code: res?.code ?? "PPRO_LIMIT",
-				message: res?.message ?? (lang === "ru" ? "Premiere Pro ExtendScript не поддерживает прямое применение .prfpset. Используйте ручной импорт в панель Effects." : "Premiere Pro ExtendScript does not expose direct .prfpset clip application.")
-			};
-		}
-	}
-	if (resource.format === "prfpset") return {
-		ok: false,
-		mode: "standalone",
-		code: "PRF_DOM_LIMITATION",
-		message: lang === "ru" ? "В браузерном режиме нет живого подключения к Adobe. Кроме того, ExtendScript DOM Premiere Pro не поддерживает прямое применение .prfpset — импортируйте файл в Effects вручную (подробно в README.md)." : "No live Adobe host detected. Note: Premiere Pro ExtendScript DOM does not support direct .prfpset clip application — import manually via the Effects panel (see README.md)."
-	};
-	return {
-		ok: true,
-		mode: "standalone",
-		code: "STANDALONE_RECORDED",
-		message: lang === "ru" ? `Запуск вне Adobe host: «${resource.name}» (.${resource.format}) записан в Recent. Внутри After Effects/Premiere Pro будет вызван реальный адаптер CEP.` : `Standalone mode: "${resource.name}" (.${resource.format}) logged to Recent. Inside After Effects/Premiere Pro the real CEP adapter runs.`
-	};
-}
-async function importAudioToHost(resource, addToTimeline, lang) {
-	const safePath = escapeExtendScriptString(resource.filePath);
-	if (isRunningInAdobeCep()) {
-		const ctx = await getAdobeHostContext();
-		if (ctx.host === "after-effects") {
-			const res = await evalHostScript(`ctAEImportAudio("${safePath}", ${addToTimeline ? "true" : "false"})`);
-			if (res?.ok) return {
-				ok: true,
-				mode: "live-cep",
-				code: "AE_AUDIO_OK",
-				message: res.addedToComp ? lang === "ru" ? `Аудио добавлено в проект и композицию «${res.compName}».` : `Audio imported and added to "${res.compName}".` : lang === "ru" ? "Аудио импортировано в проект After Effects." : "Audio imported into After Effects project."
-			};
-			return {
-				ok: false,
-				mode: "live-cep",
-				code: res?.code ?? "AE_AUDIO_ERROR",
-				message: res?.message ?? (lang === "ru" ? "Ошибка импорта аудио." : "Audio import failed.")
-			};
-		}
-		if (ctx.host === "premiere-pro") {
-			const res = await evalHostScript(`ctPProImportAudio("${safePath}", ${addToTimeline ? "true" : "false"})`);
-			if (res?.ok) return {
-				ok: true,
-				mode: "live-cep",
-				code: "PPRO_AUDIO_OK",
-				message: res.addedToTimeline ? lang === "ru" ? `Аудио добавлено на таймлайн в «${res.sequenceName}».` : `Audio placed on timeline in "${res.sequenceName}".` : lang === "ru" ? "Аудио импортировано в проект Premiere Pro." : "Audio imported into Premiere Pro project."
-			};
-			return {
-				ok: false,
-				mode: "live-cep",
-				code: res?.code ?? "PPRO_AUDIO_ERROR",
-				message: res?.message ?? (lang === "ru" ? "Ошибка импорта аудио." : "Audio import failed.")
-			};
-		}
-	}
-	return {
-		ok: true,
-		mode: "standalone",
-		code: "STANDALONE_AUDIO_LOGGED",
-		message: lang === "ru" ? `Вне Adobe CEP: действие «${addToTimeline ? "На таймлайн" : "В проект"}» для «${resource.name}» сохранено в Recent. При запуске внутри Premiere Pro / After Effects выполняется импорт через ExtendScript.` : `Standalone mode: "${addToTimeline ? "To Timeline" : "To Project"}" for "${resource.name}" logged to Recent. Inside Adobe CEP it calls ExtendScript directly.`
-	};
+		window.addEventListener("mousedown", onPointerDown);
+		window.addEventListener("keydown", onKeyDown);
+		return () => {
+			window.removeEventListener("mousedown", onPointerDown);
+			window.removeEventListener("keydown", onKeyDown);
+		};
+	}, [open]);
+	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+		ref: containerRef,
+		className: "relative",
+		children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+			type: "button",
+			onClick: () => setOpen((v) => !v),
+			"aria-expanded": open,
+			"aria-haspopup": "menu",
+			title: language === "ru" ? "Быстрые инструменты After Effects" : "Quick After Effects tools",
+			className: `inline-flex h-8 items-center gap-1.5 rounded-lg border px-2 text-xs font-medium transition-colors whitespace-nowrap ${open ? "border-violet-500/60 bg-violet-500/15 text-violet-100" : "border-[#272338] bg-[#14121D] text-zinc-300 hover:border-violet-500/40 hover:text-white"}`,
+			children: [/* @__PURE__ */ import_jsx_runtime.jsx(Wrench, {
+				className: "h-3.5 w-3.5 text-violet-300",
+				"aria-hidden": "true"
+			}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+				className: "hidden lg:inline",
+				children: language === "ru" ? "Tools" : "Tools"
+			})]
+		}), open && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+			role: "menu",
+			className: "absolute right-0 top-full z-[60] mt-2 w-64 overflow-hidden rounded-xl border border-[#342D52] bg-[#14111E] p-1.5 shadow-[0_18px_40px_-10px_rgba(0,0,0,0.85)]",
+			children: [/* @__PURE__ */ import_jsx_runtime.jsx("p", {
+				className: "px-2.5 py-1.5 text-[11px] font-medium uppercase tracking-wider text-zinc-500",
+				children: language === "ru" ? "Инструменты AE" : "AE Quick Tools"
+			}), TOOL_ITEMS.map((item) => {
+				const Icon = item.icon;
+				return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+					type: "button",
+					role: "menuitem",
+					onClick: () => {
+						onRunTool(item.id);
+						setOpen(false);
+					},
+					className: "flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-colors hover:bg-[#1F1B2F]",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+						className: "flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#201C30] text-violet-300",
+						children: /* @__PURE__ */ import_jsx_runtime.jsx(Icon, {
+							className: "h-3.5 w-3.5",
+							"aria-hidden": "true"
+						})
+					}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+						className: "min-w-0 flex-1",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+							className: "block truncate text-xs font-medium text-white",
+							children: language === "ru" ? item.ru : item.en
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+							className: "block truncate text-[11px] text-zinc-400",
+							children: language === "ru" ? item.hintRu : item.hintEn
+						})]
+					})]
+				}, item.id);
+			})]
+		})]
+	});
 }
 // src/App.tsx
 function App() {
@@ -17002,7 +17614,6 @@ function App() {
 	const [loadError, setLoadError] = import_react.useState(null);
 	const [activeSection, setActiveSection] = import_react.useState("home");
 	const [wizardOpen, setWizardOpen] = import_react.useState(false);
-	const [mobileNavOpen, setMobileNavOpen] = import_react.useState(false);
 	const [selectedPreset, setSelectedPreset] = import_react.useState(null);
 	const [searchSeed, setSearchSeed] = import_react.useState("");
 	const [hostInfo, setHostInfo] = import_react.useState(null);
@@ -17052,6 +17663,16 @@ function App() {
 		state?.settings.previewCacheLimitMb,
 		state
 	]);
+	import_react.useEffect(() => {
+		const onKeyDown = (e) => {
+			if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+				e.preventDefault();
+				setActiveSection("search");
+			}
+		};
+		window.addEventListener("keydown", onKeyDown);
+		return () => window.removeEventListener("keydown", onKeyDown);
+	}, []);
 	const handleUpdateSettings = async (patch) => {
 		const res = await updateSettings(patch);
 		setState((prev) => prev ? {
@@ -17117,6 +17738,10 @@ function App() {
 	const handleImportAudio = async (resource, addToTimeline) => {
 		const result = await importAudioToHost(resource, addToTimeline, state?.settings.language ?? "ru");
 		await handleRecordRecent(resource.id, "imported");
+		showToast(result.message, result.ok ? "success" : "warning");
+	};
+	const handleRunQuickTool = async (toolId) => {
+		const result = await runQuickAeTool(toolId, state?.settings.language ?? "ru");
 		showToast(result.message, result.ok ? "success" : "warning");
 	};
 	const handleSaveMetadata = async (resourceId, metadata) => {
@@ -17222,7 +17847,7 @@ function App() {
 			onToggleLanguage: () => handleUpdateSettings({ language: state.settings.language === "ru" ? "en" : "ru" })
 		});
 	}
-	const navItems = [
+	const topTabs = [
 		{
 			id: "home",
 			label: t.nav.home,
@@ -17245,41 +17870,30 @@ function App() {
 		},
 		{
 			id: "subtitles",
-			label: t.nav.subtitles,
+			label: languageLabel(state.settings.language, "Субтитры", "Subtitles"),
 			icon: Captions
 		},
 		{
 			id: "favorites",
-			label: t.nav.favorites,
+			label: languageLabel(state.settings.language, "Избранное", "Favorites"),
 			icon: Heart
 		},
 		{
 			id: "recent",
-			label: t.nav.recent,
+			label: languageLabel(state.settings.language, "Недавние", "Recent"),
 			icon: History
 		},
 		{
 			id: "library",
-			label: t.nav.library,
+			label: languageLabel(state.settings.language, "Папки", "Library"),
 			icon: FolderOpen
-		},
-		{
-			id: "search",
-			label: t.nav.search,
-			icon: Search
-		},
-		{
-			id: "settings",
-			label: t.nav.settings,
-			icon: Settings
 		}
 	];
 	const handleNavigate = (section) => {
 		setActiveSection(section);
-		setMobileNavOpen(false);
 	};
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-		className: "flex min-h-screen bg-[#0B0A10] text-[#F1EFFA]",
+		className: "flex min-h-screen flex-col bg-[#0B0A10] text-[#F1EFFA]",
 		children: [
 			/* @__PURE__ */ import_jsx_runtime.jsx("audio", {
 				ref: audioRef,
@@ -17288,259 +17902,234 @@ function App() {
 				onEnded: () => setIsPlaying(false),
 				preload: "none"
 			}),
-			/* @__PURE__ */ import_jsx_runtime.jsxs("aside", {
-				className: "hidden w-60 shrink-0 flex-col border-r border-[#1F1B2E] bg-[#0F0D16] md:flex",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "flex items-center gap-3 px-5 py-5 border-b border-[#1D192B]",
-					children: [/* @__PURE__ */ import_jsx_runtime.jsx(BrandLogo, { size: 32 }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-						className: "font-display text-base font-semibold tracking-tight text-white whitespace-nowrap",
-						children: t.appName
-					})]
-				}), /* @__PURE__ */ import_jsx_runtime.jsx("nav", {
-					className: "flex-1 space-y-0.5 overflow-y-auto px-3 py-4",
-					"aria-label": "Main navigation",
-					children: navItems.map((item) => {
-						const Icon = item.icon;
-						const active = activeSection === item.id;
-						return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+			/* @__PURE__ */ import_jsx_runtime.jsx("header", {
+				className: "sticky top-0 z-30 border-b border-[#1F1B2E] bg-[#0D0B14]/95 backdrop-blur-md",
+				children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "mx-auto flex h-11 w-full max-w-[1600px] items-center gap-1.5 px-2.5 sm:gap-2 sm:px-4",
+					children: [
+						/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 							type: "button",
-							onClick: () => handleNavigate(item.id),
-							className: `flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap ${active ? "bg-violet-600/18 text-violet-100 ring-1 ring-violet-500/35" : "text-zinc-400 hover:bg-[#191626] hover:text-zinc-100"}`,
-							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Icon, {
-								className: `h-4 w-4 shrink-0 ${active ? "text-violet-300" : "text-zinc-500"}`,
-								"aria-hidden": "true"
-							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "truncate",
-								children: item.label
-							})]
-						}, item.id);
-					})
-				})]
-			}),
-			mobileNavOpen && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "fixed inset-0 z-50 flex md:hidden bg-black/65",
-				role: "dialog",
-				"aria-modal": "true",
-				"aria-label": "Navigation menu",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("aside", {
-					className: "flex h-full w-64 flex-col border-r border-[#242035] bg-[#0F0D16] p-4",
-					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "mb-4 flex items-center justify-between",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2.5",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsx(BrandLogo, { size: 28 }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "font-display text-sm font-semibold text-white",
+							onClick: () => handleNavigate("home"),
+							className: "flex shrink-0 items-center gap-2 rounded-lg pr-0.5 transition-opacity hover:opacity-90",
+							title: t.appName,
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(BrandLogo, { size: 24 }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+								className: "hidden font-display text-sm font-semibold tracking-tight text-white whitespace-nowrap xl:inline",
 								children: t.appName
 							})]
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: () => setMobileNavOpen(false),
-							"aria-label": "Close menu",
-							className: "rounded-lg p-1.5 text-zinc-400 hover:text-white",
-							children: /* @__PURE__ */ import_jsx_runtime.jsx(X, {
-								className: "h-4 w-4",
-								"aria-hidden": "true"
-							})
-						})]
-					}), /* @__PURE__ */ import_jsx_runtime.jsx("nav", {
-						className: "space-y-1 overflow-y-auto",
-						children: navItems.map((item) => {
-							const Icon = item.icon;
-							const active = activeSection === item.id;
-							return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-								type: "button",
-								onClick: () => handleNavigate(item.id),
-								className: `flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium ${active ? "bg-violet-600/20 text-violet-100" : "text-zinc-400 hover:bg-[#1A1727] hover:text-white"}`,
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Icon, {
-									className: "h-4 w-4 shrink-0",
-									"aria-hidden": "true"
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: item.label })]
-							}, item.id);
-						})
-					})]
-				}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-					type: "button",
-					className: "flex-1",
-					onClick: () => setMobileNavOpen(false),
-					"aria-label": "Close menu backdrop"
-				})]
-			}),
-			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "flex min-w-0 flex-1 flex-col",
-				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
-					className: "sticky top-0 z-30 flex items-center justify-between border-b border-[#1F1B2E] bg-[#0B0A10]/90 px-4 py-3 backdrop-blur-md md:hidden",
-					children: [
-						/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: () => setMobileNavOpen(true),
-							"aria-label": "Open navigation menu",
-							className: "rounded-lg p-1.5 text-zinc-300 hover:bg-[#1A1727]",
-							children: /* @__PURE__ */ import_jsx_runtime.jsx(Menu, {
-								className: "h-5 w-5",
-								"aria-hidden": "true"
+						}),
+						/* @__PURE__ */ import_jsx_runtime.jsx("nav", {
+							className: "no-scrollbar flex min-w-0 flex-1 items-center gap-0.5 overflow-x-auto py-1",
+							"aria-label": "Main navigation",
+							children: topTabs.map((item) => {
+								const Icon = item.icon;
+								const active = activeSection === item.id;
+								return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+									type: "button",
+									onClick: () => handleNavigate(item.id),
+									title: item.label,
+									"aria-label": item.label,
+									"aria-current": active ? "page" : void 0,
+									className: `inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap ${active ? "bg-violet-600/20 px-2.5 text-violet-100 ring-1 ring-violet-500/40" : "w-8 px-0 text-zinc-400 hover:bg-[#191626] hover:text-zinc-100 lg:w-auto lg:px-2.5"}`,
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(Icon, {
+										className: `h-3.5 w-3.5 shrink-0 ${active ? "text-violet-300" : "text-zinc-400"}`,
+										"aria-hidden": "true"
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+										className: active ? "inline" : "hidden lg:inline",
+										children: item.label
+									})]
+								}, item.id);
 							})
 						}),
-						/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-							className: "font-display text-sm font-semibold text-white whitespace-nowrap",
-							children: t.appName
-						}),
-						/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: () => handleNavigate("search"),
-							"aria-label": "Search Everything",
-							className: "rounded-lg p-1.5 text-zinc-300 hover:bg-[#1A1727]",
-							children: /* @__PURE__ */ import_jsx_runtime.jsx(Search, {
-								className: "h-4 w-4",
-								"aria-hidden": "true"
-							})
+						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex shrink-0 items-center gap-1",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+									type: "button",
+									onClick: () => handleNavigate("search"),
+									title: state.settings.language === "ru" ? "Поиск по всей библиотеке (Ctrl+K)" : "Search Everything (Ctrl+K)",
+									"aria-label": "Search Everything",
+									className: `inline-flex h-8 items-center justify-center gap-1.5 rounded-lg border px-2 text-xs transition-colors ${activeSection === "search" ? "border-violet-500/60 bg-violet-500/15 text-violet-100" : "border-[#272338] bg-[#14121D] text-zinc-300 hover:border-violet-500/40 hover:text-white"}`,
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(Search, {
+										className: "h-3.5 w-3.5",
+										"aria-hidden": "true"
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+										className: "hidden font-mono text-[10px] text-zinc-500 xl:inline",
+										children: "Ctrl+K"
+									})]
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx(QuickToolsMenu, {
+									language: state.settings.language,
+									onRunTool: handleRunQuickTool
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+									type: "button",
+									onClick: () => handleNavigate("settings"),
+									title: t.nav.settings,
+									"aria-label": t.nav.settings,
+									className: `flex h-8 w-8 items-center justify-center rounded-lg border transition-colors ${activeSection === "settings" ? "border-violet-500/60 bg-violet-500/15 text-violet-200" : "border-[#272338] bg-[#14121D] text-zinc-400 hover:border-violet-500/40 hover:text-white"}`,
+									children: /* @__PURE__ */ import_jsx_runtime.jsx(Settings, {
+										className: "h-3.5 w-3.5",
+										"aria-hidden": "true"
+									})
+								})
+							]
 						})
 					]
-				}), /* @__PURE__ */ import_jsx_runtime.jsx("main", {
-					className: `flex-1 px-4 py-6 sm:px-7 lg:px-9 ${currentTrack ? "pb-24" : "pb-10"}`,
-					children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "mx-auto w-full max-w-6xl",
-						children: [
-							activeSection === "home" && /* @__PURE__ */ import_jsx_runtime.jsx(HomeView, {
-								language: state.settings.language,
-								resources: state.resources,
-								favorites: state.favorites,
-								recent: state.recent,
-								gifAutoplay: state.settings.gifAutoplay,
-								gifMaxSizeMb: state.settings.gifMaxSizeMb,
-								onNavigate: handleNavigate,
-								onQuickSearch: (q) => {
-									setSearchSeed(q);
-									setActiveSection("search");
-								},
-								onSelectPreset: setSelectedPreset,
-								onPlayAudio: handleTogglePlay
-							}),
-							activeSection === "presets" && /* @__PURE__ */ import_jsx_runtime.jsx(PresetsView, {
-								language: state.settings.language,
-								resources: state.resources,
-								favorites: state.favorites,
-								recent: state.recent,
-								gifAutoplay: state.settings.gifAutoplay,
-								gifMaxSizeMb: state.settings.gifMaxSizeMb,
-								onSelectPreset: setSelectedPreset,
-								onToggleFavorite: handleToggleFavorite
-							}),
-							activeSection === "sfx" && /* @__PURE__ */ import_jsx_runtime.jsx(AudioView, {
-								mode: "sfx",
-								language: state.settings.language,
-								resources: state.resources,
-								favorites: state.favorites,
-								playingId: currentTrack?.id ?? null,
-								isPlaying,
-								onTogglePlay: handleTogglePlay,
-								onToggleFavorite: handleToggleFavorite,
-								onImport: handleImportAudio
-							}),
-							activeSection === "music" && /* @__PURE__ */ import_jsx_runtime.jsx(AudioView, {
-								mode: "music",
-								language: state.settings.language,
-								resources: state.resources,
-								favorites: state.favorites,
-								playingId: currentTrack?.id ?? null,
-								isPlaying,
-								onTogglePlay: handleTogglePlay,
-								onToggleFavorite: handleToggleFavorite,
-								onImport: handleImportAudio
-							}),
-							activeSection === "subtitles" && /* @__PURE__ */ import_jsx_runtime.jsx(SubtitlesView, {
-								language: state.settings.language,
-								resources: state.resources,
-								settings: state.settings,
-								onUpdateSettings: handleUpdateSettings
-							}),
-							activeSection === "favorites" && /* @__PURE__ */ import_jsx_runtime.jsx(FavoritesView, {
-								language: state.settings.language,
-								resources: state.resources,
-								favorites: state.favorites,
-								gifAutoplay: state.settings.gifAutoplay,
-								gifMaxSizeMb: state.settings.gifMaxSizeMb,
-								playingId: currentTrack?.id ?? null,
-								isPlaying,
-								onSelectPreset: setSelectedPreset,
-								onTogglePlay: handleTogglePlay,
-								onToggleFavorite: handleToggleFavorite
-							}),
-							activeSection === "recent" && /* @__PURE__ */ import_jsx_runtime.jsx(RecentView, {
-								language: state.settings.language,
-								resources: state.resources,
-								recent: state.recent,
-								gifAutoplay: state.settings.gifAutoplay,
-								gifMaxSizeMb: state.settings.gifMaxSizeMb,
-								onSelectPreset: setSelectedPreset,
-								onTogglePlay: handleTogglePlay,
-								onClearRecent: handleClearRecent
-							}),
-							activeSection === "library" && /* @__PURE__ */ import_jsx_runtime.jsx(LibraryView, {
-								language: state.settings.language,
-								folders: state.folders,
-								resources: state.resources,
-								scan: state.scan,
-								demoRootPath: state.demoRootPath,
-								onAddFolder: handleAddFolder,
-								onConnectDemo: handleConnectDemo,
-								onToggleFolder: handleToggleFolder,
-								onRemoveFolder: handleRemoveFolder,
-								onScan: handleScan
-							}),
-							activeSection === "search" && /* @__PURE__ */ import_jsx_runtime.jsx(SearchView, {
-								language: state.settings.language,
-								resources: state.resources,
-								initialQuery: searchSeed,
-								gifAutoplay: state.settings.gifAutoplay,
-								gifMaxSizeMb: state.settings.gifMaxSizeMb,
-								onSelectPreset: setSelectedPreset,
-								onTogglePlay: handleTogglePlay
-							}),
-							activeSection === "settings" && /* @__PURE__ */ import_jsx_runtime.jsx(SettingsView, {
-								language: state.settings.language,
-								settings: state.settings,
-								cacheSizeBytes: state.cacheSizeBytes,
-								hostInfo,
-								onUpdateSettings: handleUpdateSettings,
-								onClearCache: async () => {
-									previewManager.clear();
-									const res = await clearPreviewCache();
-									setState((prev) => prev ? {
-										...prev,
-										cacheSizeBytes: res.cacheSizeBytes
-									} : prev);
-									showToast(state.settings.language === "ru" ? "Кэш превью очищен." : "Preview cache cleared.", "success");
-								},
-								onRescan: () => handleScan(),
-								onResetWelcome: async () => {
-									const res = await updateSettings({ onboardingCompleted: false });
-									setState((prev) => prev ? {
-										...prev,
-										settings: res.settings
-									} : prev);
-									setWizardOpen(false);
-								},
-								onResetSettings: async () => {
-									const res = await resetSettings(false);
-									setState((prev) => prev ? {
-										...prev,
-										settings: res.settings
-									} : prev);
-									showToast(state.settings.language === "ru" ? "Настройки сброшены." : "Settings reset.", "info");
-								},
-								onOpenLibrary: () => handleNavigate("library")
-							})
-						]
-					})
-				})]
+				})
+			}),
+			/* @__PURE__ */ import_jsx_runtime.jsx("main", {
+				className: `flex-1 px-3 py-3.5 sm:px-5 sm:py-4 lg:px-6 ${currentTrack ? "pb-24" : "pb-8"}`,
+				children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "mx-auto w-full max-w-[1600px]",
+					children: [
+						activeSection === "home" && /* @__PURE__ */ import_jsx_runtime.jsx(HomeView, {
+							language: state.settings.language,
+							resources: state.resources,
+							favorites: state.favorites,
+							recent: state.recent,
+							gifAutoplay: state.settings.gifAutoplay,
+							gifMaxSizeMb: state.settings.gifMaxSizeMb,
+							playingId: currentTrack?.id ?? null,
+							isPlaying,
+							onNavigate: handleNavigate,
+							onQuickSearch: (q) => {
+								setSearchSeed(q);
+								setActiveSection("search");
+							},
+							onSelectPreset: setSelectedPreset,
+							onApplyPreset: handleApplyPreset,
+							onToggleFavorite: handleToggleFavorite,
+							onPlayAudio: handleTogglePlay,
+							onImportAudio: handleImportAudio
+						}),
+						activeSection === "presets" && /* @__PURE__ */ import_jsx_runtime.jsx(PresetsView, {
+							language: state.settings.language,
+							resources: state.resources,
+							favorites: state.favorites,
+							recent: state.recent,
+							gifAutoplay: state.settings.gifAutoplay,
+							gifMaxSizeMb: state.settings.gifMaxSizeMb,
+							onSelectPreset: setSelectedPreset,
+							onApplyPreset: handleApplyPreset,
+							onToggleFavorite: handleToggleFavorite
+						}),
+						activeSection === "sfx" && /* @__PURE__ */ import_jsx_runtime.jsx(AudioView, {
+							mode: "sfx",
+							language: state.settings.language,
+							resources: state.resources,
+							favorites: state.favorites,
+							playingId: currentTrack?.id ?? null,
+							isPlaying,
+							onTogglePlay: handleTogglePlay,
+							onToggleFavorite: handleToggleFavorite,
+							onImport: handleImportAudio
+						}),
+						activeSection === "music" && /* @__PURE__ */ import_jsx_runtime.jsx(AudioView, {
+							mode: "music",
+							language: state.settings.language,
+							resources: state.resources,
+							favorites: state.favorites,
+							playingId: currentTrack?.id ?? null,
+							isPlaying,
+							onTogglePlay: handleTogglePlay,
+							onToggleFavorite: handleToggleFavorite,
+							onImport: handleImportAudio
+						}),
+						activeSection === "subtitles" && /* @__PURE__ */ import_jsx_runtime.jsx(SubtitlesView, {
+							language: state.settings.language,
+							resources: state.resources,
+							settings: state.settings,
+							onUpdateSettings: handleUpdateSettings
+						}),
+						activeSection === "favorites" && /* @__PURE__ */ import_jsx_runtime.jsx(FavoritesView, {
+							language: state.settings.language,
+							resources: state.resources,
+							favorites: state.favorites,
+							gifAutoplay: state.settings.gifAutoplay,
+							gifMaxSizeMb: state.settings.gifMaxSizeMb,
+							playingId: currentTrack?.id ?? null,
+							isPlaying,
+							onSelectPreset: setSelectedPreset,
+							onTogglePlay: handleTogglePlay,
+							onToggleFavorite: handleToggleFavorite
+						}),
+						activeSection === "recent" && /* @__PURE__ */ import_jsx_runtime.jsx(RecentView, {
+							language: state.settings.language,
+							resources: state.resources,
+							recent: state.recent,
+							gifAutoplay: state.settings.gifAutoplay,
+							gifMaxSizeMb: state.settings.gifMaxSizeMb,
+							onSelectPreset: setSelectedPreset,
+							onTogglePlay: handleTogglePlay,
+							onClearRecent: handleClearRecent
+						}),
+						activeSection === "library" && /* @__PURE__ */ import_jsx_runtime.jsx(LibraryView, {
+							language: state.settings.language,
+							folders: state.folders,
+							resources: state.resources,
+							scan: state.scan,
+							demoRootPath: state.demoRootPath,
+							onAddFolder: handleAddFolder,
+							onConnectDemo: handleConnectDemo,
+							onToggleFolder: handleToggleFolder,
+							onRemoveFolder: handleRemoveFolder,
+							onScan: handleScan
+						}),
+						activeSection === "search" && /* @__PURE__ */ import_jsx_runtime.jsx(SearchView, {
+							language: state.settings.language,
+							resources: state.resources,
+							initialQuery: searchSeed,
+							gifAutoplay: state.settings.gifAutoplay,
+							gifMaxSizeMb: state.settings.gifMaxSizeMb,
+							onSelectPreset: setSelectedPreset,
+							onTogglePlay: handleTogglePlay
+						}),
+						activeSection === "settings" && /* @__PURE__ */ import_jsx_runtime.jsx(SettingsView, {
+							language: state.settings.language,
+							settings: state.settings,
+							cacheSizeBytes: state.cacheSizeBytes,
+							hostInfo,
+							onUpdateSettings: handleUpdateSettings,
+							onClearCache: async () => {
+								previewManager.clear();
+								const res = await clearPreviewCache();
+								setState((prev) => prev ? {
+									...prev,
+									cacheSizeBytes: res.cacheSizeBytes
+								} : prev);
+								showToast(state.settings.language === "ru" ? "Кэш превью очищен." : "Preview cache cleared.", "success");
+							},
+							onRescan: () => handleScan(),
+							onResetWelcome: async () => {
+								const res = await updateSettings({ onboardingCompleted: false });
+								setState((prev) => prev ? {
+									...prev,
+									settings: res.settings
+								} : prev);
+								setWizardOpen(false);
+							},
+							onResetSettings: async () => {
+								const res = await resetSettings(false);
+								setState((prev) => prev ? {
+									...prev,
+									settings: res.settings
+								} : prev);
+								showToast(state.settings.language === "ru" ? "Настройки сброшены." : "Settings reset.", "info");
+							},
+							onOpenLibrary: () => handleNavigate("library")
+						})
+					]
+				})
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsx(PresetDetailDrawer, {
 				resource: selectedPreset,
+				allResources: state.resources,
 				isFavorite: selectedPreset ? state.favorites.includes(selectedPreset.id) : false,
 				language: state.settings.language,
 				gifAutoplay: state.settings.gifAutoplay,
 				gifMaxSizeMb: state.settings.gifMaxSizeMb,
 				onClose: () => setSelectedPreset(null),
+				onSelectPreset: setSelectedPreset,
 				onApply: handleApplyPreset,
 				onToggleFavorite: handleToggleFavorite,
 				onSaveMetadata: handleSaveMetadata
@@ -17561,11 +18150,14 @@ function App() {
 			}),
 			toast && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 				role: "status",
-				className: `fixed left-4 md:left-[16rem] z-50 max-w-sm rounded-xl border px-4 py-3 text-xs leading-relaxed shadow-xl ct-animate-scale-in ${currentTrack ? "bottom-20" : "bottom-5"} ${toast.tone === "warning" ? "border-amber-500/40 bg-[#1F1814] text-amber-100" : toast.tone === "success" ? "border-violet-500/45 bg-[#171324] text-violet-100" : "border-[#2E2945] bg-[#151220] text-zinc-100"}`,
+				className: `fixed left-4 z-50 max-w-sm rounded-xl border px-4 py-3 text-xs leading-relaxed shadow-xl ct-animate-scale-in ${currentTrack ? "bottom-20" : "bottom-5"} ${toast.tone === "warning" ? "border-amber-500/40 bg-[#1F1814] text-amber-100" : toast.tone === "success" ? "border-violet-500/45 bg-[#171324] text-violet-100" : "border-[#2E2945] bg-[#151220] text-zinc-100"}`,
 				children: toast.message
 			})
 		]
 	});
+}
+function languageLabel(lang, ru, en) {
+	return lang === "ru" ? ru : en;
 }
 // src/main.tsx
 import_client.createRoot(document.getElementById("root")).render(/* @__PURE__ */ import_jsx_runtime.jsx(App, {}));

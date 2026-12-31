@@ -177,6 +177,29 @@ export async function applyPresetToHost(resource: LibraryResource, lang: 'ru' | 
   if (isRunningInAdobeCep()) {
     const ctx = await getAdobeHostContext();
     if (ctx.host === 'after-effects') {
+      if (resource.format === 'aep' || resource.format === 'aet') {
+        const res = await evalHostScript<{ ok: boolean; code?: string; message?: string; itemName?: string }>(
+          `ctAEImportProject("${safePath}")`
+        );
+        if (res?.ok) {
+          return {
+            ok: true,
+            mode: 'live-cep',
+            code: 'AE_IMPORTED',
+            message:
+              lang === 'ru'
+                ? `Шаблон «${res.itemName ?? resource.name}» импортирован в проект After Effects.`
+                : `Template "${res.itemName ?? resource.name}" imported into After Effects project.`,
+          };
+        }
+        return {
+          ok: false,
+          mode: 'live-cep',
+          code: res?.code ?? 'AE_IMPORT_ERROR',
+          message: res?.message ?? (lang === 'ru' ? 'Не удалось импортировать проект в After Effects.' : 'Failed to import template in After Effects.'),
+        };
+      }
+
       const res = await evalHostScript<{ ok: boolean; code?: string; message?: string; compName?: string; appliedCount?: number }>(
         `ctAEApplyPreset("${safePath}")`
       );
@@ -323,3 +346,76 @@ export async function importAudioToHost(
         : `Standalone mode: "${addToTimeline ? 'To Timeline' : 'To Project'}" for "${resource.name}" logged to Recent. Inside Adobe CEP it calls ExtendScript directly.`,
   };
 }
+
+export type QuickAeToolId = 'null' | 'adjustment' | 'solid' | 'precompose' | 'center-anchor';
+
+export function getPrimaryPresetActionLabel(format: string, lang: 'ru' | 'en'): string {
+  const f = format.toLowerCase();
+  if (f === 'aep' || f === 'aet') {
+    return lang === 'ru' ? 'Импорт проекта' : 'Import Project';
+  }
+  if (f === 'mogrt') {
+    return lang === 'ru' ? 'На таймлайн' : 'Add to Timeline';
+  }
+  if (f === 'prfpset') {
+    return lang === 'ru' ? 'Инструкция' : 'Manual Import';
+  }
+  return lang === 'ru' ? 'Применить' : 'Apply';
+}
+
+export async function runQuickAeTool(toolId: QuickAeToolId, lang: 'ru' | 'en'): Promise<HostActionResult> {
+  const labels: Record<QuickAeToolId, { ru: string; en: string }> = {
+    null: { ru: 'Null-слой', en: 'Null layer' },
+    adjustment: { ru: 'Adjustment-слой', en: 'Adjustment layer' },
+    solid: { ru: 'Solid-слой', en: 'Solid layer' },
+    precompose: { ru: 'Pre-compose', en: 'Pre-compose' },
+    'center-anchor': { ru: 'Центр якоря', en: 'Center anchor' },
+  };
+
+  if (isRunningInAdobeCep()) {
+    const ctx = await getAdobeHostContext();
+    if (ctx.host !== 'after-effects') {
+      return {
+        ok: false,
+        mode: 'live-cep',
+        code: 'AE_ONLY_TOOL',
+        message:
+          lang === 'ru'
+            ? 'Быстрые инструменты слоёв доступны только внутри Adobe After Effects.'
+            : 'Quick layer tools are available inside Adobe After Effects only.',
+      };
+    }
+
+    const res = await evalHostScript<{ ok: boolean; code?: string; message?: string; count?: number; compName?: string }>(
+      `ctAEQuickTool("${toolId}")`
+    );
+    if (res?.ok) {
+      return {
+        ok: true,
+        mode: 'live-cep',
+        code: 'AE_TOOL_OK',
+        message:
+          lang === 'ru'
+            ? `Готово: ${labels[toolId].ru}${res.compName ? ` в «${res.compName}»` : ''}.`
+            : `Done: ${labels[toolId].en}${res.compName ? ` in "${res.compName}"` : ''}.`,
+      };
+    }
+    return {
+      ok: false,
+      mode: 'live-cep',
+      code: res?.code ?? 'AE_TOOL_ERROR',
+      message: res?.message ?? (lang === 'ru' ? 'Не удалось выполнить действие в After Effects.' : 'Could not run tool in After Effects.'),
+    };
+  }
+
+  return {
+    ok: true,
+    mode: 'standalone',
+    code: 'STANDALONE_TOOL',
+    message:
+      lang === 'ru'
+        ? `Инструмент «${labels[toolId].ru}» работает напрямую внутри After Effects через ExtendScript.`
+        : `"${labels[toolId].en}" runs directly inside After Effects via ExtendScript.`,
+  };
+}
+

@@ -7,11 +7,9 @@ import {
   History,
   Home,
   Layers,
-  Menu,
   Music2,
   Search,
   Settings,
-  X,
 } from 'lucide-react';
 import { BrandLogo } from './components/BrandLogo';
 import { WelcomeScreen } from './components/WelcomeScreen';
@@ -26,6 +24,7 @@ import { SearchView } from './components/SearchView';
 import { SettingsView } from './components/SettingsView';
 import { PresetDetailDrawer } from './components/PresetDetailDrawer';
 import { AudioPlayerBar } from './components/AudioPlayerBar';
+import { QuickToolsMenu } from './components/QuickToolsMenu';
 import { getTranslations } from './core/i18n';
 import {
   addLibraryFolder,
@@ -42,7 +41,14 @@ import {
   triggerLibraryScan,
   updateSettings,
 } from './services/api';
-import { applyPresetToHost, getAdobeHostContext, importAudioToHost, type HostContextInfo } from './services/adobeBridge';
+import {
+  applyPresetToHost,
+  getAdobeHostContext,
+  importAudioToHost,
+  runQuickAeTool,
+  type HostContextInfo,
+  type QuickAeToolId,
+} from './services/adobeBridge';
 import { previewManager } from './services/previewManager';
 import type {
   AppSettings,
@@ -64,7 +70,6 @@ export default function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [activeSection, setActiveSection] = useState<NavSection>('home');
   const [wizardOpen, setWizardOpen] = useState(false);
-  const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [selectedPreset, setSelectedPreset] = useState<LibraryResource | null>(null);
   const [searchSeed, setSearchSeed] = useState('');
   const [hostInfo, setHostInfo] = useState<HostContextInfo | null>(null);
@@ -118,6 +123,17 @@ export default function App() {
     document.documentElement.classList.toggle('reduce-motion', !state.settings.animationsEnabled);
     previewManager.setLimitMb(state.settings.previewCacheLimitMb);
   }, [state?.settings.language, state?.settings.animationsEnabled, state?.settings.previewCacheLimitMb, state]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setActiveSection('search');
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   const handleUpdateSettings = async (patch: Partial<AppSettings>) => {
     const res = await updateSettings(patch);
@@ -191,6 +207,12 @@ export default function App() {
     const lang = state?.settings.language ?? 'ru';
     const result = await importAudioToHost(resource, addToTimeline, lang);
     await handleRecordRecent(resource.id, 'imported');
+    showToast(result.message, result.ok ? 'success' : 'warning');
+  };
+
+  const handleRunQuickTool = async (toolId: QuickAeToolId) => {
+    const lang = state?.settings.language ?? 'ru';
+    const result = await runQuickAeTool(toolId, lang);
     showToast(result.message, result.ok ? 'success' : 'warning');
   };
 
@@ -309,26 +331,23 @@ export default function App() {
     );
   }
 
-  const navItems: Array<{ id: NavSection; label: string; icon: typeof Home }> = [
+  const topTabs: Array<{ id: NavSection; label: string; icon: typeof Home }> = [
     { id: 'home', label: t.nav.home, icon: Home },
     { id: 'presets', label: t.nav.presets, icon: Layers },
     { id: 'sfx', label: t.nav.sfx, icon: AudioWaveform },
     { id: 'music', label: t.nav.music, icon: Music2 },
-    { id: 'subtitles', label: t.nav.subtitles, icon: Captions },
-    { id: 'favorites', label: t.nav.favorites, icon: Heart },
-    { id: 'recent', label: t.nav.recent, icon: History },
-    { id: 'library', label: t.nav.library, icon: FolderOpen },
-    { id: 'search', label: t.nav.search, icon: Search },
-    { id: 'settings', label: t.nav.settings, icon: Settings },
+    { id: 'subtitles', label: languageLabel(state.settings.language, 'Субтитры', 'Subtitles'), icon: Captions },
+    { id: 'favorites', label: languageLabel(state.settings.language, 'Избранное', 'Favorites'), icon: Heart },
+    { id: 'recent', label: languageLabel(state.settings.language, 'Недавние', 'Recent'), icon: History },
+    { id: 'library', label: languageLabel(state.settings.language, 'Папки', 'Library'), icon: FolderOpen },
   ];
 
   const handleNavigate = (section: NavSection) => {
     setActiveSection(section);
-    setMobileNavOpen(false);
   };
 
   return (
-    <div className="flex min-h-screen bg-[#0B0A10] text-[#F1EFFA]">
+    <div className="flex min-h-screen flex-col bg-[#0B0A10] text-[#F1EFFA]">
       {/* Hidden shared HTML5 audio element */}
       <audio
         ref={audioRef}
@@ -338,135 +357,126 @@ export default function App() {
         preload="none"
       />
 
-      {/* Desktop sidebar */}
-      <aside className="hidden w-60 shrink-0 flex-col border-r border-[#1F1B2E] bg-[#0F0D16] md:flex">
-        <div className="flex items-center gap-3 px-5 py-5 border-b border-[#1D192B]">
-          <BrandLogo size={32} />
-          <span className="font-display text-base font-semibold tracking-tight text-white whitespace-nowrap">
-            {t.appName}
-          </span>
-        </div>
-
-        <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 py-4" aria-label="Main navigation">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            const active = activeSection === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => handleNavigate(item.id)}
-                className={`flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap ${
-                  active
-                    ? 'bg-violet-600/18 text-violet-100 ring-1 ring-violet-500/35'
-                    : 'text-zinc-400 hover:bg-[#191626] hover:text-zinc-100'
-                }`}
-              >
-                <Icon className={`h-4 w-4 shrink-0 ${active ? 'text-violet-300' : 'text-zinc-500'}`} aria-hidden="true" />
-                <span className="truncate">{item.label}</span>
-              </button>
-            );
-          })}
-        </nav>
-      </aside>
-
-      {/* Mobile / narrow Adobe panel drawer */}
-      {mobileNavOpen && (
-        <div className="fixed inset-0 z-50 flex md:hidden bg-black/65" role="dialog" aria-modal="true" aria-label="Navigation menu">
-          <aside className="flex h-full w-64 flex-col border-r border-[#242035] bg-[#0F0D16] p-4">
-            <div className="mb-4 flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
-                <BrandLogo size={28} />
-                <span className="font-display text-sm font-semibold text-white">{t.appName}</span>
-              </div>
-              <button
-                type="button"
-                onClick={() => setMobileNavOpen(false)}
-                aria-label="Close menu"
-                className="rounded-lg p-1.5 text-zinc-400 hover:text-white"
-              >
-                <X className="h-4 w-4" aria-hidden="true" />
-              </button>
-            </div>
-            <nav className="space-y-1 overflow-y-auto">
-              {navItems.map((item) => {
-                const Icon = item.icon;
-                const active = activeSection === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => handleNavigate(item.id)}
-                    className={`flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium ${
-                      active ? 'bg-violet-600/20 text-violet-100' : 'text-zinc-400 hover:bg-[#1A1727] hover:text-white'
-                    }`}
-                  >
-                    <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    <span>{item.label}</span>
-                  </button>
-                );
-              })}
-            </nav>
-          </aside>
-          <button type="button" className="flex-1" onClick={() => setMobileNavOpen(false)} aria-label="Close menu backdrop" />
-        </div>
-      )}
-
-      {/* Main viewport */}
-      <div className="flex min-w-0 flex-1 flex-col">
-        {/* Compact mobile / narrow panel header */}
-        <header className="sticky top-0 z-30 flex items-center justify-between border-b border-[#1F1B2E] bg-[#0B0A10]/90 px-4 py-3 backdrop-blur-md md:hidden">
+      {/* Unified compact top navigation bar (fits ALL 8 tabs even inside a medium AE panel) */}
+      <header className="sticky top-0 z-30 border-b border-[#1F1B2E] bg-[#0D0B14]/95 backdrop-blur-md">
+        <div className="mx-auto flex h-11 w-full max-w-[1600px] items-center gap-1.5 px-2.5 sm:gap-2 sm:px-4">
+          {/* Brand button */}
           <button
             type="button"
-            onClick={() => setMobileNavOpen(true)}
-            aria-label="Open navigation menu"
-            className="rounded-lg p-1.5 text-zinc-300 hover:bg-[#1A1727]"
+            onClick={() => handleNavigate('home')}
+            className="flex shrink-0 items-center gap-2 rounded-lg pr-0.5 transition-opacity hover:opacity-90"
+            title={t.appName}
           >
-            <Menu className="h-5 w-5" aria-hidden="true" />
+            <BrandLogo size={24} />
+            <span className="hidden font-display text-sm font-semibold tracking-tight text-white whitespace-nowrap xl:inline">
+              {t.appName}
+            </span>
           </button>
-          <span className="font-display text-sm font-semibold text-white whitespace-nowrap">{t.appName}</span>
-          <button
-            type="button"
-            onClick={() => handleNavigate('search')}
-            aria-label="Search Everything"
-            className="rounded-lg p-1.5 text-zinc-300 hover:bg-[#1A1727]"
+
+          {/* Adaptive single-row tabs: icon+label for active & wide, icon+tooltip for inactive on medium/narrow */}
+          <nav
+            className="no-scrollbar flex min-w-0 flex-1 items-center gap-0.5 overflow-x-auto py-1"
+            aria-label="Main navigation"
           >
-            <Search className="h-4 w-4" aria-hidden="true" />
-          </button>
-        </header>
+            {topTabs.map((item) => {
+              const Icon = item.icon;
+              const active = activeSection === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => handleNavigate(item.id)}
+                  title={item.label}
+                  aria-label={item.label}
+                  aria-current={active ? 'page' : undefined}
+                  className={`inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap ${
+                    active
+                      ? 'bg-violet-600/20 px-2.5 text-violet-100 ring-1 ring-violet-500/40'
+                      : 'w-8 px-0 text-zinc-400 hover:bg-[#191626] hover:text-zinc-100 lg:w-auto lg:px-2.5'
+                  }`}
+                >
+                  <Icon className={`h-3.5 w-3.5 shrink-0 ${active ? 'text-violet-300' : 'text-zinc-400'}`} aria-hidden="true" />
+                  <span className={active ? 'inline' : 'hidden lg:inline'}>{item.label}</span>
+                </button>
+              );
+            })}
+          </nav>
 
-        <main className={`flex-1 px-4 py-6 sm:px-7 lg:px-9 ${currentTrack ? 'pb-24' : 'pb-10'}`}>
-          <div className="mx-auto w-full max-w-6xl">
-            {activeSection === 'home' && (
-              <HomeView
-                language={state.settings.language}
-                resources={state.resources}
-                favorites={state.favorites}
-                recent={state.recent}
-                gifAutoplay={state.settings.gifAutoplay}
-                gifMaxSizeMb={state.settings.gifMaxSizeMb}
-                onNavigate={handleNavigate}
-                onQuickSearch={(q) => {
-                  setSearchSeed(q);
-                  setActiveSection('search');
-                }}
-                onSelectPreset={setSelectedPreset}
-                onPlayAudio={handleTogglePlay}
-              />
-            )}
+          {/* Right compact utility actions */}
+          <div className="flex shrink-0 items-center gap-1">
+            <button
+              type="button"
+              onClick={() => handleNavigate('search')}
+              title={state.settings.language === 'ru' ? 'Поиск по всей библиотеке (Ctrl+K)' : 'Search Everything (Ctrl+K)'}
+              aria-label="Search Everything"
+              className={`inline-flex h-8 items-center justify-center gap-1.5 rounded-lg border px-2 text-xs transition-colors ${
+                activeSection === 'search'
+                  ? 'border-violet-500/60 bg-violet-500/15 text-violet-100'
+                  : 'border-[#272338] bg-[#14121D] text-zinc-300 hover:border-violet-500/40 hover:text-white'
+              }`}
+            >
+              <Search className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden font-mono text-[10px] text-zinc-500 xl:inline">Ctrl+K</span>
+            </button>
 
-            {activeSection === 'presets' && (
-              <PresetsView
-                language={state.settings.language}
-                resources={state.resources}
-                favorites={state.favorites}
-                recent={state.recent}
-                gifAutoplay={state.settings.gifAutoplay}
-                gifMaxSizeMb={state.settings.gifMaxSizeMb}
-                onSelectPreset={setSelectedPreset}
-                onToggleFavorite={handleToggleFavorite}
-              />
-            )}
+            <QuickToolsMenu language={state.settings.language} onRunTool={handleRunQuickTool} />
+
+            <button
+              type="button"
+              onClick={() => handleNavigate('settings')}
+              title={t.nav.settings}
+              aria-label={t.nav.settings}
+              className={`flex h-8 w-8 items-center justify-center rounded-lg border transition-colors ${
+                activeSection === 'settings'
+                  ? 'border-violet-500/60 bg-violet-500/15 text-violet-200'
+                  : 'border-[#272338] bg-[#14121D] text-zinc-400 hover:border-violet-500/40 hover:text-white'
+              }`}
+            >
+              <Settings className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Main full-width viewport */}
+      <main className={`flex-1 px-3 py-3.5 sm:px-5 sm:py-4 lg:px-6 ${currentTrack ? 'pb-24' : 'pb-8'}`}>
+        <div className="mx-auto w-full max-w-[1600px]">
+          {activeSection === 'home' && (
+            <HomeView
+              language={state.settings.language}
+              resources={state.resources}
+              favorites={state.favorites}
+              recent={state.recent}
+              gifAutoplay={state.settings.gifAutoplay}
+              gifMaxSizeMb={state.settings.gifMaxSizeMb}
+              playingId={currentTrack?.id ?? null}
+              isPlaying={isPlaying}
+              onNavigate={handleNavigate}
+              onQuickSearch={(q) => {
+                setSearchSeed(q);
+                setActiveSection('search');
+              }}
+              onSelectPreset={setSelectedPreset}
+              onApplyPreset={handleApplyPreset}
+              onToggleFavorite={handleToggleFavorite}
+              onPlayAudio={handleTogglePlay}
+              onImportAudio={handleImportAudio}
+            />
+          )}
+
+          {activeSection === 'presets' && (
+            <PresetsView
+              language={state.settings.language}
+              resources={state.resources}
+              favorites={state.favorites}
+              recent={state.recent}
+              gifAutoplay={state.settings.gifAutoplay}
+              gifMaxSizeMb={state.settings.gifMaxSizeMb}
+              onSelectPreset={setSelectedPreset}
+              onApplyPreset={handleApplyPreset}
+              onToggleFavorite={handleToggleFavorite}
+            />
+          )}
 
             {activeSection === 'sfx' && (
               <AudioView
@@ -587,18 +597,19 @@ export default function App() {
                 onOpenLibrary={() => handleNavigate('library')}
               />
             )}
-          </div>
-        </main>
-      </div>
+        </div>
+      </main>
 
       {/* Preset detail drawer */}
       <PresetDetailDrawer
         resource={selectedPreset}
+        allResources={state.resources}
         isFavorite={selectedPreset ? state.favorites.includes(selectedPreset.id) : false}
         language={state.settings.language}
         gifAutoplay={state.settings.gifAutoplay}
         gifMaxSizeMb={state.settings.gifMaxSizeMb}
         onClose={() => setSelectedPreset(null)}
+        onSelectPreset={setSelectedPreset}
         onApply={handleApplyPreset}
         onToggleFavorite={handleToggleFavorite}
         onSaveMetadata={handleSaveMetadata}
@@ -624,7 +635,7 @@ export default function App() {
       {toast && (
         <div
           role="status"
-          className={`fixed left-4 md:left-[16rem] z-50 max-w-sm rounded-xl border px-4 py-3 text-xs leading-relaxed shadow-xl ct-animate-scale-in ${
+          className={`fixed left-4 z-50 max-w-sm rounded-xl border px-4 py-3 text-xs leading-relaxed shadow-xl ct-animate-scale-in ${
             currentTrack ? 'bottom-20' : 'bottom-5'
           } ${
             toast.tone === 'warning'
@@ -639,4 +650,8 @@ export default function App() {
       )}
     </div>
   );
+}
+
+function languageLabel(lang: 'ru' | 'en', ru: string, en: string): string {
+  return lang === 'ru' ? ru : en;
 }

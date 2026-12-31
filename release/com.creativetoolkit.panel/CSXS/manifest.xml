@@ -41,12 +41,12 @@
           <Menu>Creative Toolkit</Menu>
           <Geometry>
             <Size>
-              <Height>760</Height>
-              <Width>420</Width>
+              <Height>660</Height>
+              <Width>700</Width>
             </Size>
             <MinSize>
               <Height>420</Height>
-              <Width>320</Width>
+              <Width>380</Width>
             </MinSize>
             <MaxSize>
               <Height>1800</Height>
